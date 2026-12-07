@@ -11,12 +11,15 @@ rest of the layout.
 from __future__ import annotations
 
 from dataclasses import dataclass
-from typing import Iterable, Mapping
+from typing import TYPE_CHECKING, Iterable, Mapping
 
 from .brand import Brand, Copy, Ink
 from .field import node_field, orbit_field, portal_field
 from .metrics import TextMetrics
 from .prims import Circle, Img, Layer, Line, Poly, Rect, Scene, Slot, Text
+
+if TYPE_CHECKING:
+    from .qr import QrArt
 
 REGISTRATION = Ink("registration", (0, 0, 0), (1.0, 1.0, 1.0, 1.0))
 
@@ -129,15 +132,16 @@ class Composition:
         self.slot("logo", x - 0.06 * size, y - 0.06 * size,
                   size * 1.30 + text_w + 0.30 * size, size * 1.12)
 
-    def qr_block(self, x: float, y: float, size: float, image: str | None) -> None:
+    def qr_block(self, x: float, y: float, size: float, art: "QrArt | None") -> None:
         s = self.px(size)
         left, top = self.px(x), self.px(y)
         self.layers["layer-qr"].append(Rect(left, top, s, s, fill=self.brand.secondary))
         self.layers["layer-qr"].append(Rect(left + s * 0.045, top + s * 0.045, s * 0.91, s * 0.91,
                                              stroke=self.brand.primary, sw=s * 0.011))
-        if image:
+        if art is not None:
             inset = s * 0.105
-            self.layers["layer-qr"].append(Img(image, left + inset, top + inset, s - 2 * inset, s - 2 * inset))
+            self.layers["layer-qr"].append(Img(art.path, left + inset, top + inset, s - 2 * inset,
+                                               s - 2 * inset, rows=art.rows, quiet=art.quiet))
         out = s * 0.05
         arm, w = s * 0.20, s * 0.022
         for sx, sy, ax, ay in ((0, 0, 1, 1), (1, 0, -1, 1), (0, 1, 1, -1), (1, 1, -1, -1)):
@@ -232,7 +236,7 @@ def _artwork(c: Composition, direction: str, box: tuple[float, float, float, flo
     return stats
 
 
-def _vertical(c: Composition, direction: str, qr_image: str | None, variant: str) -> None:
+def _vertical(c: Composition, direction: str, qr_image: "QrArt | None", variant: str) -> None:
     b = c.brand
     c.plate()
     c.halo(66, 52, 58)
@@ -259,7 +263,7 @@ def _vertical(c: Composition, direction: str, qr_image: str | None, variant: str
     c.meta["artwork"] = stats
 
 
-def _landscape(c: Composition, direction: str, qr_image: str | None, variant: str) -> None:
+def _landscape(c: Composition, direction: str, qr_image: "QrArt | None", variant: str) -> None:
     b = c.brand
     c.plate()
     c.halo(118, 44, 56)
@@ -290,7 +294,7 @@ def _landscape(c: Composition, direction: str, qr_image: str | None, variant: st
     c.meta["artwork"] = stats
 
 
-def _square(c: Composition, direction: str, qr_image: str | None, variant: str) -> None:
+def _square(c: Composition, direction: str, qr_image: "QrArt | None", variant: str) -> None:
     b = c.brand
     c.plate()
     c.halo(63, 30, 50)
@@ -334,7 +338,7 @@ def _print_marks(c: Composition) -> None:
         layers.append(Line(x, y - arm, x, y + arm, REGISTRATION, w))
 
 
-def _a2(c: Composition, direction: str, qr_image: str | None, variant: str) -> None:
+def _a2(c: Composition, direction: str, qr_image: "QrArt | None", variant: str) -> None:
     b = c.brand
     c.plate()
     c.halo(66, 42, 56)
@@ -362,7 +366,7 @@ def _a2(c: Composition, direction: str, qr_image: str | None, variant: str) -> N
     c.meta["artwork"] = stats
 
 
-def _sketch_b(c: Composition, qr_image: str | None, variant: str) -> None:
+def _sketch_b(c: Composition, qr_image: "QrArt | None", variant: str) -> None:
     b = c.brand
     c.plate(b.secondary)
     stats = _artwork(c, "B", (13, 36, 87, 124), (50, 80), 11)
@@ -386,7 +390,7 @@ def _sketch_b(c: Composition, qr_image: str | None, variant: str) -> None:
            "regular", "center", 0.10)
     c.meta["artwork"] = stats
 
-def _sketch_c(c: Composition, qr_image: str | None, variant: str) -> None:
+def _sketch_c(c: Composition, qr_image: "QrArt | None", variant: str) -> None:
     b = c.brand
     c.plate()
     stats = _artwork(c, "C", (6, 10, 94, 96), (50, 52), 13)
@@ -421,7 +425,7 @@ BUILDERS = {
 
 
 def build_scene(fmt_key: str, brand: Brand, copy: Copy, metrics: TextMetrics, *,
-                variant: str = "base", qr_image: str | None = None,
+                variant: str = "base", qr_image: "QrArt | None" = None,
                 direction: str = "A", name: str | None = None) -> Scene:
     if fmt_key in BUILDERS:
         comp = Composition(FORMATS[fmt_key], brand, copy, metrics)

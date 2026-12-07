@@ -340,3 +340,58 @@ def test_three_sketch_directions_exist_and_differ():
         assert path.is_file(), name
         sizes.append(path.stat().st_size)
     assert len(set(sizes)) == 3, "the three sketches look identical in weight"
+
+def test_print_pdf_carries_no_raster_images():
+    """The QR is redrawn as CMYK squares, so the print masters stay vector."""
+    for name in ("launch-a2-print-cmyk.pdf", "launch-a2-print-cmyk-swap.pdf"):
+        path = DIST / "pdf" / name
+        assert path.is_file(), name
+        from pypdf import PdfReader
+
+        count = 0
+        for page in PdfReader(str(path)).pages:
+            xobjects = (page.get("/Resources", {}) or {}).get("/XObject") or {}
+            if hasattr(xobjects, "get_object"):
+                xobjects = xobjects.get_object()
+            for ref in xobjects.values():
+                if str(ref.get_object().get("/Subtype")) == "/Image":
+                    count += 1
+        assert count == 0, (name, count)
+
+
+def test_print_pdf_qr_is_pure_k_vector():
+    from src.qr import module_rows
+
+    rows = module_rows(qr_payloads()["payload"])
+    assert len(rows) >= 21 and all(isinstance(c, bool) for row in rows for c in row)
+    data = (DIST / "pdf" / "launch-a2-print-cmyk.pdf").read_bytes()
+    assert b"0 0 0 1 k" in data, "vector QR squares are not drawn in 100 % K"
+
+
+def test_the_one_page_design_note_ships_with_the_artwork():
+    from pypdf import PdfReader
+
+    from src.design_notes import DIRECTIONS
+
+    path = DIST / "pdf" / "design-notes.pdf"
+    assert path.is_file()
+    reader = PdfReader(str(path))
+    assert len(reader.pages) == 1
+    media = [float(v) for v in reader.pages[0].mediabox]
+    assert abs((media[2] - media[0]) / 72 * 25.4 - 210.0) < 0.3
+    assert abs((media[3] - media[1]) / 72 * 25.4 - 297.0) < 0.3
+    assert len(DIRECTIONS) == 3
+    for name, body in DIRECTIONS:
+        assert 60 <= len(body) <= 100, (name, len(body))
+    text = "".join(page.extract_text() or "" for page in reader.pages)
+    for _, body in DIRECTIONS:
+        assert body[:10] in text
+    assert "选定 A" in text or "选定A" in text
+
+
+def test_deliverables_folder_holds_the_full_manifest():
+    from tools.verify import EXPECTED
+
+    present = {p.relative_to(DIST).as_posix() for p in DIST.rglob("*") if p.is_file()}
+    assert present == set(EXPECTED), (sorted(present - set(EXPECTED)), sorted(set(EXPECTED) - present))
+    assert len(EXPECTED) == 31

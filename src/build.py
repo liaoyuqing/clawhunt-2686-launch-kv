@@ -10,9 +10,9 @@ import sys
 
 from PIL import Image, ImageDraw, ImageFont
 
-from . import layout, qr
+from . import design_notes, layout, qr
 from .brand import load_brand, load_copy, qr_payloads
-from .fonts import ensure_weights
+from .fonts import ensure_weights, provenance
 from .metrics import TextMetrics
 from .prims import Text
 from .render_pdf import render_pdf
@@ -95,10 +95,10 @@ def main(argv=None) -> int:
     fonts = ensure_weights(verbose=True)
     metrics = TextMetrics(fonts)
     payloads = qr_payloads()
-    qr_base = qr.make_qr(payloads["payload"], str(ROOT / "build" / "qr-entry-base.png"),
-                         brand.primary, brand.secondary)
-    qr_swap = qr.make_qr(payloads["payload_swap"], str(ROOT / "build" / "qr-entry-swap.png"),
-                         brand.primary, brand.secondary)
+    qr_base = qr.qr_art(payloads["payload"], str(ROOT / "build" / "qr-entry-base.png"),
+                        brand.primary, brand.secondary)
+    qr_swap = qr.qr_art(payloads["payload_swap"], str(ROOT / "build" / "qr-entry-swap.png"),
+                        brand.primary, brand.secondary)
 
     report = []
     measures = {}
@@ -107,9 +107,9 @@ def main(argv=None) -> int:
             continue
         fmt = layout.FORMATS[key]
         base = layout.build_scene(key, brand, copies["base"], metrics, variant="base",
-                                  qr_image=str(qr_base), name=f"launch-{key}")
+                                  qr_image=qr_base, name=f"launch-{key}")
         swap = layout.build_scene(key, brand, copies["swap"], metrics, variant="swap",
-                                  qr_image=str(qr_swap), name=f"launch-{key}-swap")
+                                  qr_image=qr_swap, name=f"launch-{key}-swap")
         for scene in (base, swap):
             inject_spec(scene, fmt)
         suffix = "" if key != "a2" else ""
@@ -142,13 +142,15 @@ def main(argv=None) -> int:
         if args.only and key not in args.only:
             continue
         scene = layout.build_scene(key if key != "sketch-a" else "vertical", brand, copies["base"],
-                                   metrics, direction=branch, qr_image=str(qr_base), name=key)
+                                   metrics, direction=branch, qr_image=qr_base, name=key)
         inject_spec(scene, layout.FORMATS["vertical"])
         write_svg(scene, out / "svg" / f"{key}.svg")
         png = render_png(scene, fonts, out / "png" / f"{key}.png", 2.0)
         report.append({"format": key, "px": [scene.w, scene.h], "dpi": 96, "layers": len(scene.layers),
                        "prims": len(scene.prims()), "png": png.name, "png_bytes": png.stat().st_size,
                        "sha256": sha256(png)})
+
+    notes = design_notes.build(out / "pdf" / "design-notes.pdf", fonts, brand)
 
     (out / "checks").mkdir(parents=True, exist_ok=True)
     (out / "checks" / "measurements.json").write_text(json.dumps(measures, indent=2, ensure_ascii=False),
@@ -163,6 +165,11 @@ def main(argv=None) -> int:
         lines.append(f"{key}: slots_base={len(m['base'])} slots_swap={len(m['swap'])} "
                      f"outside={bad or 'none'} hash_equal={m['geometry_hash']['base'] == m['geometry_hash']['swap']} "
                      f"title_ratio={m['title_fit']['swap']['ratio']}")
+    lines.append("")
+    lines.append(f"design-notes.pdf  1 page A4  {notes.stat().st_size / 1024:.1f} kB  bytes={notes.stat().st_size}")
+    for row in provenance(fonts):
+        lines.append(f"font {row['file']:24s} sha256={row['sha256']}  "
+                     f"{row['bytes'] / 1e6:.2f} MB  source={row['source']}")
     (out / "checks" / "build-report.txt").write_text("\n".join(lines) + "\n", encoding="utf-8")
     print("\n".join(lines))
     return 0

@@ -1,8 +1,9 @@
 == deliverables ==
-deliverables/checks/build-report.txt               899 B  sha256:315aa8560cb4372c
+deliverables/checks/build-report.txt             1,204 B  sha256:42a5213a4f1ef4b4
 deliverables/checks/measurements.json           17,775 B  sha256:7c11ea75e61c62ef
-deliverables/pdf/launch-a2-print-cmyk-swap.pdf   174,551 B  sha256:b49b5091862f3e50
-deliverables/pdf/launch-a2-print-cmyk.pdf      173,359 B  sha256:b9e32eb46f723965
+deliverables/pdf/design-notes.pdf               77,350 B  sha256:adf9c1cc2b22e2fe
+deliverables/pdf/launch-a2-print-cmyk-swap.pdf   163,864 B  sha256:8ef364e72c14fd9e
+deliverables/pdf/launch-a2-print-cmyk.pdf      161,041 B  sha256:23867eb9ba2891a6
 deliverables/png/launch-a2-swap.png            831,766 B  sha256:965a2dd392849852
 deliverables/png/launch-a2.png                 774,274 B  sha256:4220dcadc7527e73
 deliverables/png/launch-landscape-swap.png     250,040 B  sha256:b1c09e284af58d58
@@ -29,7 +30,8 @@ deliverables/svg/launch-vertical-swap.svg       50,881 B  sha256:375bcab5102c3f1
 deliverables/svg/sketch-a.svg                   50,823 B  sha256:818423395e9da239
 deliverables/svg/sketch-b.svg                   15,218 B  sha256:03f08e0e8a87c9af
 deliverables/svg/sketch-c.svg                   32,294 B  sha256:917d4338ec31b377
-files in deliverables/: 30
+files in deliverables/: 31 (expected 31)
+missing: none   unexpected: none
 
 == raster sizes ==
 launch-a2-swap.png       5031x7087 px  RGB
@@ -44,27 +46,37 @@ sketch-a.png             1080x1920 px  RGB
 sketch-b.png             1080x1920 px  RGB
 sketch-c.png             1080x1920 px  RGB
 
+== design-notes.pdf ==
+pages               1
+size on disk        77,350 B
+page size           210.0 x 297.0 mm (A4 = 210.0 x 297.0)
+direction paragraphs 99 / 86 / 92 chars
+
 == launch-a2-print-cmyk-swap.pdf ==
-size on disk        174,551 B
+pages               1
+size on disk        163,864 B
 MediaBox            1207.56 x 1700.79 pt = 426.0 x 600.0 mm
 TrimBox             1190.55 x 1683.78 pt = 420.0 x 594.0 mm
 TrimBox inset       left 3.0 mm  bottom 3.0 mm
 RGB fill ops        0
 RGB stroke ops      0
-CMYK fill ops       462
-CMYK stroke ops     296
+CMYK fill ops       377
+CMYK stroke ops     214
+raster images       0 (pypdf)  0 (fitz)
 font /F2+0    /AAAAAA+NotoSansSC-Bold            embedded=True
 font /F3+0    /AAAAAA+NotoSansSC-Regular         embedded=True
 
 == launch-a2-print-cmyk.pdf ==
-size on disk        173,359 B
+pages               1
+size on disk        161,041 B
 MediaBox            1207.56 x 1700.79 pt = 426.0 x 600.0 mm
 TrimBox             1190.55 x 1683.78 pt = 420.0 x 594.0 mm
 TrimBox inset       left 3.0 mm  bottom 3.0 mm
 RGB fill ops        0
 RGB stroke ops      0
-CMYK fill ops       448
-CMYK stroke ops     253
+CMYK fill ops       378
+CMYK stroke ops     213
+raster images       0 (pypdf)  0 (fitz)
 font /F2+0    /AAAAAA+NotoSansSC-Bold            embedded=True
 font /F3+0    /AAAAAA+NotoSansSC-Regular         embedded=True
 
@@ -126,3 +138,9 @@ a2         swap     date       851x113      True
 a2         swap     qr         875x875      True
 a2         swap     cta        932x119      True
 a2         swap     footer     1236x69      True
+
+== font provenance ==
+font NotoSansSC-Regular.ttf   sha256=9843469db469e85c90b689d374e39034dcb0863821e8ac5e59566b5e3fff8a32  10.60 MB  source=repo
+font NotoSansSC-Bold.ttf      sha256=de8b54e578a49d2bd2a887689d5923a98bfcef3367548a02de58214d55124b3c  10.59 MB  source=repo
+
+all checks passed

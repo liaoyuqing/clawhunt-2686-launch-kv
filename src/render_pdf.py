@@ -25,6 +25,28 @@ def _c(ink) -> CMYKColor:
     return CMYKColor(*ink.cmyk)
 
 
+def _qr_vector(c, prim: Img, X, Y, sx: float, sy: float) -> None:
+    """Draw the QR grid as CMYK squares - no raster image in the print file.
+
+    The symbol is a two-colour flat graphic, so the print master carries it as
+    geometry: 100 % K squares sized to the module grid.  A 1024 px RGB bitmap
+    would force the RIP to resample and could pick up a colour cast.
+    """
+    n = len(prim.rows) + 2 * prim.quiet
+    cw = prim.w * sx / n
+    ch = prim.h * sy / n
+    x0 = X(prim.x)
+    y0 = Y(prim.y + prim.h)
+    c.setFillColorCMYK(0, 0, 0, 1)
+    for r, row in enumerate(prim.rows):
+        y = y0 + (n - prim.quiet - r - 1) * ch
+        for col, dark in enumerate(row):
+            if dark:
+                # 0.4 % overlap keeps adjacent squares from showing hairline seams.
+                c.rect(x0 + (col + prim.quiet) * cw, y, cw * 1.004, ch * 1.004,
+                       stroke=0, fill=1)
+
+
 def render_pdf(scene: Scene, fonts: dict, path: str) -> pathlib.Path:
     register_fonts(fonts)
     f = scene.meta.get("format_spec", {})
@@ -106,8 +128,13 @@ def render_pdf(scene: Scene, fonts: dict, path: str) -> pathlib.Path:
                 to.textOut(prim.s)
                 c.drawText(to)
             elif isinstance(prim, Img):
-                c.drawImage(str(prim.path), X(prim.x), Y(prim.y + prim.h),
-                            prim.w * sx, prim.h * sy, mask=None)
+                if prim.rows:
+                    # The QR symbol is redrawn module by module: a print master
+                    # must not carry a 1024 px DeviceRGB bitmap for a flat grid.
+                    _qr_vector(c, prim, X, Y, sx, sy)
+                else:
+                    c.drawImage(str(prim.path), X(prim.x), Y(prim.y + prim.h),
+                                prim.w * sx, prim.h * sy, mask=None)
             else:
                 raise TypeError(f"unsupported primitive: {type(prim).__name__}")
 

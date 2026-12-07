@@ -114,6 +114,8 @@ class Img:
     y: float
     w: float
     h: float
+    rows: tuple[tuple[bool, ...], ...] | None = None
+    quiet: int = 0
 
     def describe(self) -> dict:
         return {"k": "img", "path": self.path, "x": _r(self.x), "y": _r(self.y),

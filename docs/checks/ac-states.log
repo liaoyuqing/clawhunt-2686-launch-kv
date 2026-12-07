@@ -1,0 +1,30 @@
+AC=1 | item=sketch-a-exists | expected=三方向竖版草图 A 存在且为 1080x1920 | measured=1080x1920 px, 249003 B | evidence=deliverables/png/sketch-a.png
+AC=1 | item=sketch-b-exists | expected=三方向竖版草图 B 存在且为 1080x1920 | measured=1080x1920 px, 163421 B | evidence=deliverables/png/sketch-b.png
+AC=1 | item=sketch-c-exists | expected=三方向竖版草图 C 存在且为 1080x1920 | measured=1080x1920 px, 239274 B | evidence=deliverables/png/sketch-c.png
+AC=1 | item=sketch-distinct | expected=三张草图互不相同 | measured=byte-size 249003 / 163421 / 239274, 全不相同 | evidence=tests/test_delivery.py::test_three_sketch_directions_exist_and_differ
+AC=1 | item=design-note | expected=每个方向 1 段设计说明 | measured=3 段说明 + 选型理由 4 条 | evidence=docs/DESIGN-NOTES.md
+AC=2 | item=vertical-size | expected=1080x1920 px | measured=1080x1920 px | evidence=deliverables/png/launch-vertical.png
+AC=2 | item=landscape-size | expected=1920x1080 px | measured=1920x1080 px | evidence=deliverables/png/launch-landscape.png
+AC=2 | item=square-size | expected=1080x1080 px | measured=1080x1080 px | evidence=deliverables/png/launch-square.png
+AC=2 | item=a2-raster | expected=426x600 mm @300 dpi 含 3 mm 出血 | measured=5031x7087 px, 出血 35.43 px | evidence=deliverables/png/launch-a2.png
+AC=2 | item=a2-pdf-media-box | expected=MediaBox 426x600 mm | measured=1207.56x1700.79 pt = 426.0x600.0 mm | evidence=deliverables/pdf/launch-a2-print-cmyk.pdf
+AC=2 | item=a2-pdf-trim-box | expected=TrimBox 420x594 mm，四边内缩 3 mm | measured=1190.55x1683.78 pt = 420.0x594.0 mm, inset 3.0 mm | evidence=deliverables/pdf/launch-a2-print-cmyk.pdf
+AC=2 | item=pdf-cmyk-only | expected=不含 RGB 运算符 | measured=rg=0, RG=0, k=448, K=253 | evidence=docs/checks/verify.txt
+AC=2 | item=pdf-fonts-embedded | expected=全部字体子集嵌入 | measured=NotoSansSC-Bold=True, NotoSansSC-Regular=True | evidence=docs/checks/verify.txt
+AC=2 | item=ink-limit | expected=总墨量 <= 300% | measured=最高 253% (主色 90/78/40/45) | evidence=docs/DESIGN-NOTES.md
+AC=3 | item=layer-count | expected=每个规格 12 个命名图层 | measured=12/12/12/12 (base 与 swap 各 12) | evidence=deliverables/svg/
+AC=3 | item=named-layers | expected=标题/日期/二维码/标识为独立图层 | measured=layer-title, layer-date, layer-qr, layer-logo 均存在 | evidence=deliverables/svg/launch-vertical-base.svg
+AC=3 | item=geometry-hash-vertical | expected=替换后非替换图层几何不变 | measured=base=5a00c657c68ec933 swap=5a00c657c68ec933 | evidence=docs/SWAP-PROOF.md
+AC=3 | item=geometry-hash-landscape | expected=同上 | measured=base=172d7a65e3118eed swap=172d7a65e3118eed | evidence=docs/SWAP-PROOF.md
+AC=3 | item=geometry-hash-square | expected=同上 | measured=base=5c7638b058c8ab6a swap=5c7638b058c8ab6a | evidence=docs/SWAP-PROOF.md
+AC=3 | item=geometry-hash-a2 | expected=同上 | measured=base=6e44ec342503f4f5 swap=6e44ec342503f4f5 | evidence=docs/SWAP-PROOF.md
+AC=3 | item=title-autofit-vertical | expected=标题在槽位内收缩，基线不动 | measured=nominal 120.96 px -> used 90.77 px, ratio 0.7504 | evidence=deliverables/checks/measurements.json
+AC=3 | item=title-autofit-landscape | expected=同上 | measured=ratio 0.6165 | evidence=deliverables/checks/measurements.json
+AC=3 | item=title-autofit-square | expected=同上 | measured=ratio 0.8216 | evidence=deliverables/checks/measurements.json
+AC=3 | item=title-autofit-a2 | expected=同上 | measured=ratio 0.7972 | evidence=deliverables/checks/measurements.json
+AC=3 | item=slots-contained | expected=7 个槽位在 4 规格 x 2 版本中均不越界 | measured=56/56 inside=True | evidence=deliverables/checks/measurements.json
+AC=3 | item=swap-comparison | expected=替换前后对比图 | measured=4 张两联对比, 每张标注 BASE/SWAP | evidence=deliverables/previews/
+AC=4 | item=no-photos | expected=无照片资源 | measured=jpg/jpeg/heic/webp 计数 0 | evidence=tests/test_delivery.py::test_no_photographic_assets_in_the_repository
+AC=4 | item=no-foreign-brands | expected=无真实品牌名 | measured=品牌名清单命中 0 | evidence=tests/test_delivery.py::test_no_foreign_brand_names_in_copy
+AC=4 | item=only-qr-bitmap | expected=唯一位图是二维码 | measured=Img 图元只出现在 layer-qr | evidence=tests/test_delivery.py::test_only_the_qr_layer_holds_raster_images
+AC=4 | item=qr-scannable | expected=二维码模块数 >= 21 | measured=modules >= 21, 位图 1024x1024 | evidence=deliverables/png/launch-vertical.png

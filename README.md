@@ -8,16 +8,16 @@
 
 | 文件 | 规格 | 用途 |
 | --- | --- | --- |
-| `dist/png/launch-vertical.png` | 1080 × 1920 px | 竖版主 KV，公众号/朋友圈/站内开屏 |
-| `dist/png/launch-landscape.png` | 1920 × 1080 px | 横版，官网 banner、发布会大屏 |
-| `dist/png/launch-square.png` | 1080 × 1080 px | 方版，信息流/社群卡片 |
-| `dist/png/launch-a2.png` | 5031 × 7087 px（426 × 600 mm @300 dpi，含 3 mm 出血） | A2 印刷版像素预览 |
-| `dist/pdf/launch-a2-print-cmyk.pdf` | MediaBox 426 × 600 mm，TrimBox 420 × 594 mm | 印厂文件，纯 CMYK、字体全嵌入 |
-| `dist/previews/swap-compare-*.png` | 四种规格 | 图层替换前后对比图 |
-| `dist/svg/launch-*.svg` | 四种规格 × 基础/替换 | 可编辑矢量源，图层命名保留 |
-| `dist/png/sketch-a.png` `sketch-b.png` `sketch-c.png` | 1080 × 1920 px | 三方向竖版草图 |
-| `dist/checks/measurements.json` | JSON | 每个可替换图层槽位的像素实测 |
-| `dist/build-report.txt` | 文本 | 一次构建的完整输出 |
+| `deliverables/png/launch-vertical.png` | 1080 × 1920 px | 竖版主 KV，公众号/朋友圈/站内开屏 |
+| `deliverables/png/launch-landscape.png` | 1920 × 1080 px | 横版，官网 banner、发布会大屏 |
+| `deliverables/png/launch-square.png` | 1080 × 1080 px | 方版，信息流/社群卡片 |
+| `deliverables/png/launch-a2.png` | 5031 × 7087 px（426 × 600 mm @300 dpi，含 3 mm 出血） | A2 印刷版像素预览 |
+| `deliverables/pdf/launch-a2-print-cmyk.pdf` | MediaBox 426 × 600 mm，TrimBox 420 × 594 mm | 印厂文件，纯 CMYK、字体全嵌入 |
+| `deliverables/previews/swap-compare-*.png` | 四种规格 | 图层替换前后对比图 |
+| `deliverables/svg/launch-*.svg` | 四种规格 × 基础/替换 | 可编辑矢量源，图层命名保留 |
+| `deliverables/png/sketch-a.png` `sketch-b.png` `sketch-c.png` | 1080 × 1920 px | 三方向竖版草图 |
+| `deliverables/checks/measurements.json` | JSON | 每个可替换图层槽位的像素实测 |
+| `deliverables/build-report.txt` | 文本 | 一次构建的完整输出 |
 
 ## 环境与依赖
 
@@ -28,7 +28,7 @@
 ## 构建
 
 ```bash
-python -m src.build --out dist
+python -m src.build --out deliverables
 ```
 
 实测输出（节选，Windows 10 / Python 3.11.9）：
@@ -38,7 +38,7 @@ ClawForge pid 2686 build report
 
 vertical   1080x1920 px  layers=12  prims=526  png=launch-vertical.png  243 kB
 landscape  1920x1080 px  layers=12  prims=555  png=launch-landscape.png  236 kB
-square     1080x1080 px  layers=12  prims=374  png=launch-square.png  192 kB
+square     1080x1080 px  layers=12  prims=375  png=launch-square.png  195 kB
 a2         5031x7087 px  layers=12  prims=489  png=launch-a2.png  756 kB
 sketch-a   1080x1920 px  layers=12  prims=526  png=sketch-a.png  243 kB
 sketch-b   1080x1920 px  layers=12  prims=56  png=sketch-b.png  160 kB
@@ -57,7 +57,7 @@ a2: slots_base=7 slots_swap=7 outside=none hash_equal=True title_ratio=0.7972
 python -m pytest tests -q
 ```
 
-实测：`25 passed in 2.07s`（同一次运行在冷缓存下为 3.89 s；完整输出见 [docs/checks/pytest.txt](docs/checks/pytest.txt) 与 [docs/CHECKS.md](docs/CHECKS.md)）。测试覆盖四个规格的像素尺寸、A2 的 300 dpi 与 3 mm 出血换算、PDF 的 MediaBox/TrimBox、纯 CMYK 与字体嵌入、12 个图层是否齐全、替换后非替换图层几何哈希是否不变、标题自动适配、槽位实测是否越界、文案硬性规则、二维码有效性、配色是否只由三种品牌墨混合而成、总墨量是否 ≤ 300%、是否出现外来品牌名、是否夹带照片资源。
+实测：`25 passed in 2.17s`（冷缓存首次运行为 3.85 s，差异只在字体实例化与图片解码；完整输出见 [docs/checks/pytest.txt](docs/checks/pytest.txt) 与 [docs/CHECKS.md](docs/CHECKS.md)）。测试覆盖四个规格的像素尺寸、A2 的 300 dpi 与 3 mm 出血换算、PDF 的 MediaBox/TrimBox、纯 CMYK 与字体嵌入、12 个图层是否齐全、替换后非替换图层几何哈希是否不变、标题自动适配、槽位实测是否越界、文案硬性规则、二维码有效性、配色是否只由三种品牌墨混合而成、总墨量是否 ≤ 300%、是否出现外来品牌名、是否夹带照片资源。
 
 ## 目录结构
 
@@ -74,7 +74,7 @@ src/qr.py          二维码生成
 src/build.py       一次构建全部产物与实测报告
 tests/             25 条验收用例
 docs/              设计说明、印前规格、替换证明、实测日志
-dist/              已构建产物（随仓库提交，便于直接取用）
+deliverables/              已构建产物（随仓库提交，便于直接取用）
 ```
 
 ## 可替换图层与替换方式
@@ -90,7 +90,7 @@ dist/              已构建产物（随仓库提交，便于直接取用）
 3. **换二维码**：`layer-qr` 内的位图是真实可扫的二维码，替换为同尺寸 PNG 后保留原有沙色底板与角标。
 4. **换日期**：`layer-date` 是独立文本，基线固定在版式网格上；示例值为 `YYYY.MM.DD`，交付时按上线日替换。
 
-`dist/previews/swap-compare-*.png` 是同一版式在替换前后的并排对比；替换版刻意使用更长的标题（两行合计 14 字）与不同二维码内容，用来证明版式不因内容变化而位移。`docs/SWAP-PROOF.md` 记录几何哈希与逐槽位像素实测。
+`deliverables/previews/swap-compare-*.png` 是同一版式在替换前后的并排对比；替换版刻意使用更长的标题（两行合计 14 字）与不同二维码内容，用来证明版式不因内容变化而位移。`docs/SWAP-PROOF.md` 记录几何哈希与逐槽位像素实测。
 
 ## 印刷
 
@@ -100,9 +100,9 @@ dist/              已构建产物（随仓库提交，便于直接取用）
 
 | 需求 | 交付 | 证据 |
 | --- | --- | --- |
-| 3 个不同方向的竖版草图，各附 1 段设计说明 | `dist/png/sketch-a/b/c.png` + 三方向说明 | `docs/DESIGN-NOTES.md` |
+| 3 个不同方向的竖版草图，各附 1 段设计说明 | `deliverables/png/sketch-a/b/c.png` + 三方向说明 | `docs/DESIGN-NOTES.md` |
 | 选定方向完成竖版、横版、方版、A2 印刷版，尺寸与出血符合 | `launch-vertical/landscape/square/a2` + 印厂 PDF | `docs/PRINT-SPEC.md`、`tests/test_delivery.py` 尺寸用例 |
-| 标题/日期/二维码/标识为独立可替换图层，替换后版式不变形，附前后对比 | 5 个可替换图层 + 4 张对比图 | `docs/SWAP-PROOF.md`、`dist/checks/measurements.json` |
+| 标题/日期/二维码/标识为独立可替换图层，替换后版式不变形，附前后对比 | 5 个可替换图层 + 4 张对比图 | `docs/SWAP-PROOF.md`、`deliverables/checks/measurements.json` |
 | 不含真实人物照片、真实地标、真实品牌名 | 全部为几何图形与排印，无照片资源 | `tests/test_delivery.py` 中资源与品牌名用例 |
 
 ## 许可与来源

@@ -1,0 +1,1006 @@
+{
+  "vertical": {
+    "base": {
+      "logo": {
+        "layer": "layer-logo",
+        "slot_px": [
+          72.9,
+          55.6,
+          242.7,
+          50.8
+        ],
+        "ink_px": [
+          73,
+          56,
+          227,
+          50
+        ],
+        "inside": true
+      },
+      "title": {
+        "layer": "layer-title",
+        "slot_px": [
+          75.6,
+          1128.6,
+          928.8,
+          329.4
+        ],
+        "ink_px": [
+          79,
+          1169,
+          728,
+          263
+        ],
+        "inside": true
+      },
+      "subtitle": {
+        "layer": "layer-subtitle",
+        "slot_px": [
+          75.6,
+          1463.4,
+          756.0,
+          64.8
+        ],
+        "ink_px": [
+          77,
+          1485,
+          630,
+          33
+        ],
+        "inside": true
+      },
+      "date": {
+        "layer": "layer-date",
+        "slot_px": [
+          75.6,
+          1602.7,
+          432.0,
+          60.5
+        ],
+        "ink_px": [
+          76,
+          1624,
+          202,
+          22
+        ],
+        "inside": true
+      },
+      "qr": {
+        "layer": "layer-qr",
+        "slot_px": [
+          826.1,
+          1607.0,
+          189.2,
+          189.2
+        ],
+        "ink_px": [
+          826,
+          1607,
+          189,
+          189
+        ],
+        "inside": true
+      },
+      "cta": {
+        "layer": "layer-cta",
+        "slot_px": [
+          75.6,
+          1697.8,
+          594.0,
+          49.7
+        ],
+        "ink_px": [
+          76,
+          1712,
+          190,
+          25
+        ],
+        "inside": true
+      },
+      "footer": {
+        "layer": "layer-footer",
+        "slot_px": [
+          75.6,
+          1842.5,
+          928.8,
+          38.9
+        ],
+        "ink_px": [
+          76,
+          1853,
+          254,
+          15
+        ],
+        "inside": true
+      }
+    },
+    "swap": {
+      "logo": {
+        "layer": "layer-logo",
+        "slot_px": [
+          72.9,
+          55.6,
+          185.5,
+          50.8
+        ],
+        "ink_px": [
+          73,
+          56,
+          171,
+          50
+        ],
+        "inside": true
+      },
+      "title": {
+        "layer": "layer-title",
+        "slot_px": [
+          75.6,
+          1128.6,
+          928.8,
+          329.4
+        ],
+        "ink_px": [
+          77,
+          1232,
+          921,
+          199
+        ],
+        "inside": true
+      },
+      "subtitle": {
+        "layer": "layer-subtitle",
+        "slot_px": [
+          75.6,
+          1463.4,
+          756.0,
+          64.8
+        ],
+        "ink_px": [
+          77,
+          1485,
+          630,
+          33
+        ],
+        "inside": true
+      },
+      "date": {
+        "layer": "layer-date",
+        "slot_px": [
+          75.6,
+          1602.7,
+          432.0,
+          60.5
+        ],
+        "ink_px": [
+          76,
+          1624,
+          178,
+          22
+        ],
+        "inside": true
+      },
+      "qr": {
+        "layer": "layer-qr",
+        "slot_px": [
+          826.1,
+          1607.0,
+          189.2,
+          189.2
+        ],
+        "ink_px": [
+          826,
+          1607,
+          189,
+          189
+        ],
+        "inside": true
+      },
+      "cta": {
+        "layer": "layer-cta",
+        "slot_px": [
+          75.6,
+          1697.8,
+          594.0,
+          49.7
+        ],
+        "ink_px": [
+          76,
+          1712,
+          190,
+          25
+        ],
+        "inside": true
+      },
+      "footer": {
+        "layer": "layer-footer",
+        "slot_px": [
+          75.6,
+          1842.5,
+          928.8,
+          38.9
+        ],
+        "ink_px": [
+          76,
+          1853,
+          254,
+          15
+        ],
+        "inside": true
+      }
+    },
+    "title_fit": {
+      "base": {
+        "nominal": 120.96,
+        "used": 120.96,
+        "ratio": 1.0
+      },
+      "swap": {
+        "nominal": 120.96,
+        "used": 90.77,
+        "ratio": 0.7504
+      }
+    },
+    "geometry_hash": {
+      "base": "5a00c657c68ec933",
+      "swap": "5a00c657c68ec933"
+    },
+    "prims": 526,
+    "size": [
+      1080,
+      1920
+    ]
+  },
+  "landscape": {
+    "base": {
+      "logo": {
+        "layer": "layer-logo",
+        "slot_px": [
+          73.3,
+          62.5,
+          208.0,
+          43.5
+        ],
+        "ink_px": [
+          74,
+          63,
+          193,
+          43
+        ],
+        "inside": true
+      },
+      "title": {
+        "layer": "layer-title",
+        "slot_px": [
+          75.6,
+          324.0,
+          669.6,
+          280.8
+        ],
+        "ink_px": [
+          78,
+          372,
+          643,
+          232
+        ],
+        "inside": true
+      },
+      "subtitle": {
+        "layer": "layer-subtitle",
+        "slot_px": [
+          75.6,
+          642.6,
+          648.0,
+          60.5
+        ],
+        "ink_px": [
+          77,
+          653,
+          592,
+          31
+        ],
+        "inside": true
+      },
+      "date": {
+        "layer": "layer-date",
+        "slot_px": [
+          75.6,
+          751.7,
+          367.2,
+          56.2
+        ],
+        "ink_px": [
+          75,
+          767,
+          188,
+          21
+        ],
+        "inside": true
+      },
+      "qr": {
+        "layer": "layer-qr",
+        "slot_px": [
+          66.8,
+          822.8,
+          152.5,
+          152.5
+        ],
+        "ink_px": [
+          67,
+          823,
+          152,
+          152
+        ],
+        "inside": true
+      },
+      "cta": {
+        "layer": "layer-cta",
+        "slot_px": [
+          232.2,
+          881.3,
+          432.0,
+          54.0
+        ],
+        "ink_px": [
+          232,
+          885,
+          191,
+          25
+        ],
+        "inside": true
+      },
+      "footer": {
+        "layer": "layer-footer",
+        "slot_px": [
+          75.6,
+          997.9,
+          928.8,
+          36.7
+        ],
+        "ink_px": [
+          76,
+          1008,
+          253,
+          15
+        ],
+        "inside": true
+      }
+    },
+    "swap": {
+      "logo": {
+        "layer": "layer-logo",
+        "slot_px": [
+          73.3,
+          62.5,
+          159.0,
+          43.5
+        ],
+        "ink_px": [
+          74,
+          63,
+          145,
+          43
+        ],
+        "inside": true
+      },
+      "title": {
+        "layer": "layer-title",
+        "slot_px": [
+          75.6,
+          324.0,
+          669.6,
+          280.8
+        ],
+        "ink_px": [
+          77,
+          456,
+          667,
+          145
+        ],
+        "inside": true
+      },
+      "subtitle": {
+        "layer": "layer-subtitle",
+        "slot_px": [
+          75.6,
+          642.6,
+          648.0,
+          60.5
+        ],
+        "ink_px": [
+          77,
+          653,
+          592,
+          31
+        ],
+        "inside": true
+      },
+      "date": {
+        "layer": "layer-date",
+        "slot_px": [
+          75.6,
+          751.7,
+          367.2,
+          56.2
+        ],
+        "ink_px": [
+          76,
+          767,
+          168,
+          21
+        ],
+        "inside": true
+      },
+      "qr": {
+        "layer": "layer-qr",
+        "slot_px": [
+          66.8,
+          822.8,
+          152.5,
+          152.5
+        ],
+        "ink_px": [
+          67,
+          823,
+          152,
+          152
+        ],
+        "inside": true
+      },
+      "cta": {
+        "layer": "layer-cta",
+        "slot_px": [
+          232.2,
+          881.3,
+          432.0,
+          54.0
+        ],
+        "ink_px": [
+          232,
+          885,
+          191,
+          25
+        ],
+        "inside": true
+      },
+      "footer": {
+        "layer": "layer-footer",
+        "slot_px": [
+          75.6,
+          997.9,
+          928.8,
+          36.7
+        ],
+        "ink_px": [
+          76,
+          1008,
+          253,
+          15
+        ],
+        "inside": true
+      }
+    },
+    "title_fit": {
+      "base": {
+        "nominal": 106.92,
+        "used": 106.92,
+        "ratio": 1.0
+      },
+      "swap": {
+        "nominal": 106.92,
+        "used": 65.92,
+        "ratio": 0.6165
+      }
+    },
+    "geometry_hash": {
+      "base": "172d7a65e3118eed",
+      "swap": "172d7a65e3118eed"
+    },
+    "prims": 555,
+    "size": [
+      1920,
+      1080
+    ]
+  },
+  "square": {
+    "base": {
+      "logo": {
+        "layer": "layer-logo",
+        "slot_px": [
+          67.9,
+          56.0,
+          208.0,
+          43.5
+        ],
+        "ink_px": [
+          68,
+          56,
+          193,
+          43
+        ],
+        "inside": true
+      },
+      "title": {
+        "layer": "layer-title",
+        "slot_px": [
+          70.2,
+          615.6,
+          939.6,
+          248.4
+        ],
+        "ink_px": [
+          72,
+          630,
+          644,
+          233
+        ],
+        "inside": true
+      },
+      "subtitle": {
+        "layer": "layer-subtitle",
+        "slot_px": [
+          70.2,
+          870.5,
+          777.6,
+          58.3
+        ],
+        "ink_px": [
+          71,
+          891,
+          593,
+          31
+        ],
+        "inside": true
+      },
+      "date": {
+        "layer": "layer-date",
+        "slot_px": [
+          70.2,
+          943.9,
+          367.2,
+          54.0
+        ],
+        "ink_px": [
+          69,
+          965,
+          164,
+          18
+        ],
+        "inside": true
+      },
+      "qr": {
+        "layer": "layer-qr",
+        "slot_px": [
+          878.3,
+          902.1,
+          126.9,
+          126.9
+        ],
+        "ink_px": [
+          878,
+          902,
+          127,
+          127
+        ],
+        "inside": true
+      },
+      "cta": {
+        "layer": "layer-cta",
+        "slot_px": [
+          70.2,
+          1003.3,
+          496.8,
+          49.7
+        ],
+        "ink_px": [
+          71,
+          1009,
+          175,
+          24
+        ],
+        "inside": true
+      },
+      "footer": {
+        "layer": "layer-footer",
+        "slot_px": [
+          70.2,
+          1046.5,
+          648.0,
+          32.4
+        ],
+        "ink_px": [
+          70,
+          1055,
+          186,
+          12
+        ],
+        "inside": true
+      }
+    },
+    "swap": {
+      "logo": {
+        "layer": "layer-logo",
+        "slot_px": [
+          67.9,
+          56.0,
+          159.0,
+          43.5
+        ],
+        "ink_px": [
+          68,
+          56,
+          146,
+          43
+        ],
+        "inside": true
+      },
+      "title": {
+        "layer": "layer-title",
+        "slot_px": [
+          70.2,
+          615.6,
+          939.6,
+          248.4
+        ],
+        "ink_px": [
+          72,
+          662,
+          931,
+          201
+        ],
+        "inside": true
+      },
+      "subtitle": {
+        "layer": "layer-subtitle",
+        "slot_px": [
+          70.2,
+          870.5,
+          777.6,
+          58.3
+        ],
+        "ink_px": [
+          71,
+          891,
+          593,
+          31
+        ],
+        "inside": true
+      },
+      "date": {
+        "layer": "layer-date",
+        "slot_px": [
+          70.2,
+          943.9,
+          367.2,
+          54.0
+        ],
+        "ink_px": [
+          70,
+          965,
+          151,
+          18
+        ],
+        "inside": true
+      },
+      "qr": {
+        "layer": "layer-qr",
+        "slot_px": [
+          878.3,
+          902.1,
+          126.9,
+          126.9
+        ],
+        "ink_px": [
+          878,
+          902,
+          127,
+          127
+        ],
+        "inside": true
+      },
+      "cta": {
+        "layer": "layer-cta",
+        "slot_px": [
+          70.2,
+          1003.3,
+          496.8,
+          49.7
+        ],
+        "ink_px": [
+          71,
+          1009,
+          175,
+          24
+        ],
+        "inside": true
+      },
+      "footer": {
+        "layer": "layer-footer",
+        "slot_px": [
+          70.2,
+          1046.5,
+          648.0,
+          32.4
+        ],
+        "ink_px": [
+          70,
+          1055,
+          186,
+          12
+        ],
+        "inside": true
+      }
+    },
+    "title_fit": {
+      "base": {
+        "nominal": 112.32,
+        "used": 107.34,
+        "ratio": 0.9557
+      },
+      "swap": {
+        "nominal": 112.32,
+        "used": 92.28,
+        "ratio": 0.8216
+      }
+    },
+    "geometry_hash": {
+      "base": "5c7638b058c8ab6a",
+      "swap": "5c7638b058c8ab6a"
+    },
+    "prims": 375,
+    "size": [
+      1080,
+      1080
+    ]
+  },
+  "a2": {
+    "base": {
+      "logo": {
+        "layer": "layer-logo",
+        "slot_px": [
+          325.0,
+          390.4,
+          1076.6,
+          225.4
+        ],
+        "ink_px": [
+          329,
+          394,
+          1007,
+          218
+        ],
+        "inside": true
+      },
+      "title": {
+        "layer": "layer-title",
+        "slot_px": [
+          337.1,
+          4125.4,
+          4356.8,
+          1257.8
+        ],
+        "ink_px": [
+          351,
+          4167,
+          3158,
+          1138
+        ],
+        "inside": true
+      },
+      "subtitle": {
+        "layer": "layer-subtitle",
+        "slot_px": [
+          337.1,
+          5353.0,
+          3421.1,
+          322.0
+        ],
+        "ink_px": [
+          341,
+          5500,
+          3017,
+          152
+        ],
+        "inside": true
+      },
+      "date": {
+        "layer": "layer-date",
+        "slot_px": [
+          337.1,
+          5911.4,
+          2012.4,
+          291.8
+        ],
+        "ink_px": [
+          336,
+          6004,
+          967,
+          111
+        ],
+        "inside": true
+      },
+      "qr": {
+        "layer": "layer-qr",
+        "slot_px": [
+          3823.2,
+          5684.7,
+          881.2,
+          881.2
+        ],
+        "ink_px": [
+          3826,
+          5688,
+          875,
+          875
+        ],
+        "inside": true
+      },
+      "cta": {
+        "layer": "layer-cta",
+        "slot_px": [
+          337.1,
+          6288.8,
+          2767.1,
+          241.5
+        ],
+        "ink_px": [
+          342,
+          6357,
+          932,
+          119
+        ],
+        "inside": true
+      },
+      "footer": {
+        "layer": "layer-footer",
+        "slot_px": [
+          337.1,
+          6671.1,
+          4326.7,
+          191.2
+        ],
+        "ink_px": [
+          340,
+          6755,
+          1236,
+          69
+        ],
+        "inside": true
+      }
+    },
+    "swap": {
+      "logo": {
+        "layer": "layer-logo",
+        "slot_px": [
+          325.0,
+          390.4,
+          823.1,
+          225.4
+        ],
+        "ink_px": [
+          329,
+          394,
+          758,
+          218
+        ],
+        "inside": true
+      },
+      "title": {
+        "layer": "layer-title",
+        "slot_px": [
+          337.1,
+          4125.4,
+          4356.8,
+          1257.8
+        ],
+        "ink_px": [
+          347,
+          4375,
+          4297,
+          926
+        ],
+        "inside": true
+      },
+      "subtitle": {
+        "layer": "layer-subtitle",
+        "slot_px": [
+          337.1,
+          5353.0,
+          3421.1,
+          322.0
+        ],
+        "ink_px": [
+          341,
+          5500,
+          3017,
+          152
+        ],
+        "inside": true
+      },
+      "date": {
+        "layer": "layer-date",
+        "slot_px": [
+          337.1,
+          5911.4,
+          2012.4,
+          291.8
+        ],
+        "ink_px": [
+          341,
+          6002,
+          851,
+          113
+        ],
+        "inside": true
+      },
+      "qr": {
+        "layer": "layer-qr",
+        "slot_px": [
+          3823.2,
+          5684.7,
+          881.2,
+          881.2
+        ],
+        "ink_px": [
+          3826,
+          5688,
+          875,
+          875
+        ],
+        "inside": true
+      },
+      "cta": {
+        "layer": "layer-cta",
+        "slot_px": [
+          337.1,
+          6288.8,
+          2767.1,
+          241.5
+        ],
+        "ink_px": [
+          342,
+          6357,
+          932,
+          119
+        ],
+        "inside": true
+      },
+      "footer": {
+        "layer": "layer-footer",
+        "slot_px": [
+          337.1,
+          6671.1,
+          4326.7,
+          191.2
+        ],
+        "ink_px": [
+          340,
+          6755,
+          1236,
+          69
+        ],
+        "inside": true
+      }
+    },
+    "title_fit": {
+      "base": {
+        "nominal": 533.29,
+        "used": 525.29,
+        "ratio": 0.985
+      },
+      "swap": {
+        "nominal": 533.29,
+        "used": 425.11,
+        "ratio": 0.7972
+      }
+    },
+    "geometry_hash": {
+      "base": "6e44ec342503f4f5",
+      "swap": "6e44ec342503f4f5"
+    },
+    "prims": 489,
+    "size": [
+      5031,
+      7087
+    ]
+  }
+}

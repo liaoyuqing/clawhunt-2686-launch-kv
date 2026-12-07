@@ -21,7 +21,7 @@ python -m pip install -r requirements.txt
 ## 构建
 
 ```bash
-python -m src.build --out dist
+python -m src.build --out deliverables
 ```
 
 输出（`docs/checks/build-report.txt` 原文）：
@@ -31,7 +31,7 @@ ClawForge pid 2686 build report
 
 vertical   1080x1920 px  layers=12  prims=526  png=launch-vertical.png  243 kB
 landscape  1920x1080 px  layers=12  prims=555  png=launch-landscape.png  236 kB
-square     1080x1080 px  layers=12  prims=374  png=launch-square.png  192 kB
+square     1080x1080 px  layers=12  prims=375  png=launch-square.png  195 kB
 a2         5031x7087 px  layers=12  prims=489  png=launch-a2.png  756 kB
 sketch-a   1080x1920 px  layers=12  prims=526  png=sketch-a.png  243 kB
 sketch-b   1080x1920 px  layers=12  prims=56  png=sketch-b.png  160 kB
@@ -54,10 +54,10 @@ python -m pytest tests -q
 
 ```text
 .........................                                                [100%]
-25 passed in 2.07s
+25 passed in 2.17s
 ```
 
-同一套用例在冷缓存首次运行为 `25 passed in 3.89s`，差异只是字体实例化与图片解码的缓存。
+同一套用例在冷缓存首次运行为 `25 passed in 3.85s`，差异只是字体实例化与图片解码的缓存。
 
 ## 交付物核对
 

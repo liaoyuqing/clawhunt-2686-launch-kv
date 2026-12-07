@@ -13,7 +13,7 @@
 
 ## 印刷文件
 
-`dist/pdf/launch-a2-print-cmyk.pdf`（基础版）与 `-swap.pdf`（替换版）：
+`deliverables/pdf/launch-a2-print-cmyk.pdf`（基础版）与 `-swap.pdf`（替换版）：
 
 - MediaBox：426 × 600 mm（含出血）。
 - TrimBox：420 × 594 mm，四边各内缩 3 mm。

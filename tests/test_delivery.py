@@ -4,7 +4,7 @@ Run from the repository root::
 
     python -m pytest tests -q
 
-The suite reads the built artefacts in ``dist/`` and re-derives the scenes in
+The suite reads the built artefacts in ``deliverables/`` and re-derives the scenes in
 memory, so a green run proves both the shipped files and the generator agree.
 """
 
@@ -29,7 +29,7 @@ from src.fonts import ensure_weights  # noqa: E402
 from src.metrics import TextMetrics  # noqa: E402
 from src.prims import Circle, Img, Line, Poly, Rect, Text  # noqa: E402
 
-DIST = ROOT / "dist"
+DIST = ROOT / "deliverables"
 SPECS = ("vertical", "landscape", "square", "a2")
 EXPECTED_PX = {"vertical": (1080, 1920), "landscape": (1920, 1080), "square": (1080, 1080)}
 

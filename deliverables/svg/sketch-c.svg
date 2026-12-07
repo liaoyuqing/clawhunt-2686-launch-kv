@@ -1,0 +1,199 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" width="1080" height="1920" viewBox="0 0 1080 1920" version="1.1">
+  <title>sketch-c</title>
+  <desc>ClawForge launch KV - 1080x1920 px, editable layer groups.</desc>
+  <g id="layer-background" inkscape:groupmode="layer" inkscape:label="Background" data-label="Background">
+    <rect x="0" y="0" width="1080" height="1920" fill="#1F2A44"/>
+  </g>
+  <g id="layer-graphic" inkscape:groupmode="layer" inkscape:label="Artwork / node field" data-label="Artwork / node field">
+    <line x1="892.572" y1="561.6" x2="933.254" y2="561.6" fill="none" stroke="#8E8C8D" stroke-width="1.728"/>
+    <line x1="891.231" y1="592.329" x2="911.494" y2="594.102" fill="none" stroke="#575C69" stroke-width="0.756"/>
+    <line x1="887.216" y1="622.824" x2="907.248" y2="626.356" fill="none" stroke="#575C69" stroke-width="0.756"/>
+    <line x1="880.559" y1="652.852" x2="900.206" y2="658.117" fill="none" stroke="#575C69" stroke-width="0.756"/>
+    <line x1="871.31" y1="682.187" x2="890.424" y2="689.144" fill="none" stroke="#575C69" stroke-width="0.756"/>
+    <line x1="859.539" y1="710.604" x2="877.974" y2="719.2" fill="none" stroke="#575C69" stroke-width="0.756"/>
+    <line x1="845.337" y1="737.886" x2="880.568" y2="758.227" fill="none" stroke="#8E8C8D" stroke-width="1.728"/>
+    <line x1="828.81" y1="763.827" x2="845.473" y2="775.494" fill="none" stroke="#575C69" stroke-width="0.756"/>
+    <line x1="810.086" y1="788.229" x2="825.668" y2="801.304" fill="none" stroke="#575C69" stroke-width="0.756"/>
+    <line x1="789.306" y1="810.906" x2="803.689" y2="825.289" fill="none" stroke="#575C69" stroke-width="0.756"/>
+    <line x1="766.629" y1="831.686" x2="779.704" y2="847.268" fill="none" stroke="#575C69" stroke-width="0.756"/>
+    <line x1="742.227" y1="850.41" x2="753.894" y2="867.073" fill="none" stroke="#575C69" stroke-width="0.756"/>
+    <line x1="716.286" y1="866.937" x2="736.627" y2="902.168" fill="none" stroke="#8E8C8D" stroke-width="1.728"/>
+    <line x1="689.004" y1="881.139" x2="697.6" y2="899.574" fill="none" stroke="#575C69" stroke-width="0.756"/>
+    <line x1="660.587" y1="892.91" x2="667.544" y2="912.024" fill="none" stroke="#575C69" stroke-width="0.756"/>
+    <line x1="631.252" y1="902.159" x2="636.517" y2="921.806" fill="none" stroke="#575C69" stroke-width="0.756"/>
+    <line x1="601.224" y1="908.816" x2="604.756" y2="928.848" fill="none" stroke="#575C69" stroke-width="0.756"/>
+    <line x1="570.729" y1="912.831" x2="572.502" y2="933.094" fill="none" stroke="#575C69" stroke-width="0.756"/>
+    <line x1="540" y1="914.172" x2="540" y2="954.854" fill="none" stroke="#8E8C8D" stroke-width="1.728"/>
+    <line x1="509.271" y1="912.831" x2="507.498" y2="933.094" fill="none" stroke="#575C69" stroke-width="0.756"/>
+    <line x1="478.776" y1="908.816" x2="475.244" y2="928.848" fill="none" stroke="#575C69" stroke-width="0.756"/>
+    <line x1="448.748" y1="902.159" x2="443.483" y2="921.806" fill="none" stroke="#575C69" stroke-width="0.756"/>
+    <line x1="419.413" y1="892.91" x2="412.456" y2="912.024" fill="none" stroke="#575C69" stroke-width="0.756"/>
+    <line x1="390.996" y1="881.139" x2="382.4" y2="899.574" fill="none" stroke="#575C69" stroke-width="0.756"/>
+    <line x1="363.714" y1="866.937" x2="343.373" y2="902.168" fill="none" stroke="#8E8C8D" stroke-width="1.728"/>
+    <line x1="337.773" y1="850.41" x2="326.106" y2="867.073" fill="none" stroke="#575C69" stroke-width="0.756"/>
+    <line x1="313.371" y1="831.686" x2="300.296" y2="847.268" fill="none" stroke="#575C69" stroke-width="0.756"/>
+    <line x1="290.694" y1="810.906" x2="276.311" y2="825.289" fill="none" stroke="#575C69" stroke-width="0.756"/>
+    <line x1="269.914" y1="788.229" x2="254.332" y2="801.304" fill="none" stroke="#575C69" stroke-width="0.756"/>
+    <line x1="251.19" y1="763.827" x2="234.527" y2="775.494" fill="none" stroke="#575C69" stroke-width="0.756"/>
+    <line x1="234.663" y1="737.886" x2="199.432" y2="758.227" fill="none" stroke="#8E8C8D" stroke-width="1.728"/>
+    <line x1="220.461" y1="710.604" x2="202.026" y2="719.2" fill="none" stroke="#575C69" stroke-width="0.756"/>
+    <line x1="208.69" y1="682.187" x2="189.576" y2="689.144" fill="none" stroke="#575C69" stroke-width="0.756"/>
+    <line x1="199.441" y1="652.852" x2="179.794" y2="658.117" fill="none" stroke="#575C69" stroke-width="0.756"/>
+    <line x1="192.784" y1="622.824" x2="172.752" y2="626.356" fill="none" stroke="#575C69" stroke-width="0.756"/>
+    <line x1="188.769" y1="592.329" x2="168.506" y2="594.102" fill="none" stroke="#575C69" stroke-width="0.756"/>
+    <line x1="187.428" y1="561.6" x2="146.746" y2="561.6" fill="none" stroke="#8E8C8D" stroke-width="1.728"/>
+    <line x1="188.769" y1="530.871" x2="168.506" y2="529.098" fill="none" stroke="#575C69" stroke-width="0.756"/>
+    <line x1="192.784" y1="500.376" x2="172.752" y2="496.844" fill="none" stroke="#575C69" stroke-width="0.756"/>
+    <line x1="199.441" y1="470.348" x2="179.794" y2="465.083" fill="none" stroke="#575C69" stroke-width="0.756"/>
+    <line x1="208.69" y1="441.013" x2="189.576" y2="434.056" fill="none" stroke="#575C69" stroke-width="0.756"/>
+    <line x1="220.461" y1="412.596" x2="202.026" y2="404" fill="none" stroke="#575C69" stroke-width="0.756"/>
+    <line x1="234.663" y1="385.314" x2="199.432" y2="364.973" fill="none" stroke="#8E8C8D" stroke-width="1.728"/>
+    <line x1="251.19" y1="359.373" x2="234.527" y2="347.706" fill="none" stroke="#575C69" stroke-width="0.756"/>
+    <line x1="269.914" y1="334.971" x2="254.332" y2="321.896" fill="none" stroke="#575C69" stroke-width="0.756"/>
+    <line x1="290.694" y1="312.294" x2="276.311" y2="297.911" fill="none" stroke="#575C69" stroke-width="0.756"/>
+    <line x1="313.371" y1="291.514" x2="300.296" y2="275.932" fill="none" stroke="#575C69" stroke-width="0.756"/>
+    <line x1="337.773" y1="272.79" x2="326.106" y2="256.127" fill="none" stroke="#575C69" stroke-width="0.756"/>
+    <line x1="363.714" y1="256.263" x2="343.373" y2="221.032" fill="none" stroke="#8E8C8D" stroke-width="1.728"/>
+    <line x1="390.996" y1="242.061" x2="382.4" y2="223.626" fill="none" stroke="#575C69" stroke-width="0.756"/>
+    <line x1="419.413" y1="230.29" x2="412.456" y2="211.176" fill="none" stroke="#575C69" stroke-width="0.756"/>
+    <line x1="448.748" y1="221.041" x2="443.483" y2="201.394" fill="none" stroke="#575C69" stroke-width="0.756"/>
+    <line x1="478.776" y1="214.384" x2="475.244" y2="194.352" fill="none" stroke="#575C69" stroke-width="0.756"/>
+    <line x1="509.271" y1="210.369" x2="507.498" y2="190.106" fill="none" stroke="#575C69" stroke-width="0.756"/>
+    <line x1="540" y1="209.028" x2="540" y2="168.346" fill="none" stroke="#8E8C8D" stroke-width="1.728"/>
+    <line x1="570.729" y1="210.369" x2="572.502" y2="190.106" fill="none" stroke="#575C69" stroke-width="0.756"/>
+    <line x1="601.224" y1="214.384" x2="604.756" y2="194.352" fill="none" stroke="#575C69" stroke-width="0.756"/>
+    <line x1="631.252" y1="221.041" x2="636.517" y2="201.394" fill="none" stroke="#575C69" stroke-width="0.756"/>
+    <line x1="660.587" y1="230.29" x2="667.544" y2="211.176" fill="none" stroke="#575C69" stroke-width="0.756"/>
+    <line x1="689.004" y1="242.061" x2="697.6" y2="223.626" fill="none" stroke="#575C69" stroke-width="0.756"/>
+    <line x1="716.286" y1="256.263" x2="736.627" y2="221.032" fill="none" stroke="#8E8C8D" stroke-width="1.728"/>
+    <line x1="742.227" y1="272.79" x2="753.894" y2="256.127" fill="none" stroke="#575C69" stroke-width="0.756"/>
+    <line x1="766.629" y1="291.514" x2="779.704" y2="275.932" fill="none" stroke="#575C69" stroke-width="0.756"/>
+    <line x1="789.306" y1="312.294" x2="803.689" y2="297.911" fill="none" stroke="#575C69" stroke-width="0.756"/>
+    <line x1="810.086" y1="334.971" x2="825.668" y2="321.896" fill="none" stroke="#575C69" stroke-width="0.756"/>
+    <line x1="828.81" y1="359.373" x2="845.473" y2="347.706" fill="none" stroke="#575C69" stroke-width="0.756"/>
+    <line x1="845.337" y1="385.314" x2="880.568" y2="364.973" fill="none" stroke="#8E8C8D" stroke-width="1.728"/>
+    <line x1="859.539" y1="412.596" x2="877.974" y2="404" fill="none" stroke="#575C69" stroke-width="0.756"/>
+    <line x1="871.31" y1="441.013" x2="890.424" y2="434.056" fill="none" stroke="#575C69" stroke-width="0.756"/>
+    <line x1="880.559" y1="470.348" x2="900.206" y2="465.083" fill="none" stroke="#575C69" stroke-width="0.756"/>
+    <line x1="887.216" y1="500.376" x2="907.248" y2="496.844" fill="none" stroke="#575C69" stroke-width="0.756"/>
+    <line x1="891.231" y1="530.871" x2="911.494" y2="529.098" fill="none" stroke="#575C69" stroke-width="0.756"/>
+    <line x1="688.979" y1="569.055" x2="871.817" y2="578.205" fill="none" stroke="#333C51" stroke-width="0.54"/>
+    <line x1="665.292" y1="642.546" x2="819.059" y2="741.888" fill="none" stroke="#333C51" stroke-width="0.54"/>
+    <line x1="608.033" y1="694.347" x2="691.528" y2="857.264" fill="none" stroke="#333C51" stroke-width="0.54"/>
+    <line x1="532.545" y1="710.579" x2="523.395" y2="893.417" fill="none" stroke="#333C51" stroke-width="0.54"/>
+    <line x1="459.054" y1="686.892" x2="359.712" y2="840.659" fill="none" stroke="#333C51" stroke-width="0.54"/>
+    <line x1="407.253" y1="629.633" x2="244.336" y2="713.128" fill="none" stroke="#333C51" stroke-width="0.54"/>
+    <line x1="391.021" y1="554.145" x2="208.183" y2="544.995" fill="none" stroke="#333C51" stroke-width="0.54"/>
+    <line x1="414.708" y1="480.654" x2="260.941" y2="381.312" fill="none" stroke="#333C51" stroke-width="0.54"/>
+    <line x1="471.967" y1="428.853" x2="388.472" y2="265.936" fill="none" stroke="#333C51" stroke-width="0.54"/>
+    <line x1="547.455" y1="412.621" x2="556.605" y2="229.783" fill="none" stroke="#333C51" stroke-width="0.54"/>
+    <line x1="620.946" y1="436.308" x2="720.288" y2="282.541" fill="none" stroke="#333C51" stroke-width="0.54"/>
+    <line x1="672.747" y1="493.567" x2="835.664" y2="410.072" fill="none" stroke="#333C51" stroke-width="0.54"/>
+    <polyline points="399.301,467.069 405.48,458.466 412.184,450.265 419.388,442.499 427.062,435.198 435.178,428.391 443.702,422.104 452.603,416.362 461.845,411.187 471.393,406.599 481.208,402.616 491.253,399.255 501.488,396.527 511.873,394.444 522.369,393.013 532.933,392.241 543.525,392.131 554.103,392.682 564.626,393.892 575.053,395.758 585.343,398.271 595.456,401.422 605.352,405.199 614.993,409.586 624.341,414.567 633.36,420.122 642.015,426.229 650.271,432.865 658.096,440.004 665.46,447.617 672.335,455.676 678.692,464.148 684.508,473.001 689.76,482.2 694.427,491.709 698.49,501.491 701.935,511.508 704.748,521.72 706.917,532.088 708.434,542.571 709.294,553.128 709.493,563.719 709.029,574.301 707.906,584.834 706.127,595.276 703.699,605.586 700.632,615.725 696.938,625.652 692.631,635.329 687.728,644.719 682.248,653.783 676.213,662.488 669.645,670.799 662.572,678.683 655.019,686.11 647.018,693.051 638.599,699.479" fill="none" stroke="#9C9896" stroke-width="1.404"/>
+    <polyline points="680.699,656.131 674.52,664.734 667.816,672.935 660.612,680.701 652.938,688.002 644.822,694.809 636.298,701.096 627.397,706.838 618.155,712.013 608.607,716.601 598.792,720.584 588.747,723.945 578.512,726.673 568.127,728.756 557.631,730.187 547.067,730.959 536.475,731.069 525.897,730.518 515.374,729.308 504.947,727.442 494.657,724.929 484.544,721.778 474.648,718.001 465.007,713.614 455.659,708.633 446.64,703.078 437.985,696.971 429.729,690.335 421.904,683.196 414.54,675.583 407.665,667.524 401.308,659.052 395.492,650.199 390.24,641 385.573,631.491 381.51,621.709 378.065,611.692 375.252,601.48 373.083,591.112 371.566,580.629 370.706,570.072 370.507,559.481 370.971,548.899 372.094,538.366 373.873,527.924 376.301,517.614 379.368,507.475 383.062,497.548 387.369,487.871 392.272,478.481 397.752,469.417 403.787,460.712 410.355,452.401 417.428,444.517 424.981,437.09 432.982,430.149 441.401,423.721" fill="none" stroke="#474E5E" stroke-width="0.54"/>
+    <circle cx="399.301" cy="467.069" r="4.752" fill="#D8CEBD"/>
+    <circle cx="474.637" cy="405.203" r="4.752" fill="#D8CEBD"/>
+    <circle cx="571.59" cy="395.064" r="4.752" fill="#D8CEBD"/>
+    <circle cx="658.096" cy="440.004" r="4.752" fill="#D8CEBD"/>
+    <circle cx="705.543" cy="525.16" r="4.752" fill="#D8CEBD"/>
+    <circle cx="698.239" cy="622.369" r="4.752" fill="#D8CEBD"/>
+    <circle cx="638.599" cy="699.479" r="6.415" fill="#E4572E"/>
+    <polyline points="778.844,648.785 772.905,663.595 766.049,678.003 758.302,691.952 749.696,705.389 740.264,718.259 730.043,730.512 719.074,742.099 707.4,752.976 695.066,763.1 682.122,772.429 668.618,780.929 654.607,788.564 640.145,795.306 625.289,801.128 610.097,806.006 594.628,809.921 578.945,812.859 563.108,814.807 547.18,815.758 531.224,815.707 515.302,814.657 499.478,812.609 483.813,809.573 468.37,805.561 453.209,800.587 438.389,794.673 423.97,787.84 410.007,780.117 396.557,771.533 383.672,762.122 371.402,751.921 359.796,740.971 348.9,729.315 338.756,716.998 329.405,704.069 320.883,690.579 313.225,676.581 306.459,662.13 300.613,647.283 295.71,632.099 291.769,616.637 288.806,600.959 286.832,585.125 285.855,569.199 285.878,553.243 286.903,537.319 288.924,521.492" fill="none" stroke="#888789" stroke-width="1.404"/>
+    <polyline points="301.156,474.415 307.095,459.605 313.951,445.197 321.698,431.248 330.304,417.811 339.736,404.941 349.957,392.688 360.926,381.101 372.6,370.224 384.934,360.1 397.878,350.771 411.382,342.271 425.393,334.636 439.855,327.894 454.711,322.072 469.903,317.194 485.372,313.279 501.055,310.341 516.892,308.393 532.82,307.442 548.776,307.493 564.698,308.543 580.522,310.591 596.187,313.627 611.63,317.639 626.791,322.613 641.611,328.527 656.03,335.36 669.993,343.083 683.443,351.667 696.328,361.078 708.598,371.279 720.204,382.229 731.1,393.885 741.244,406.202 750.595,419.131 759.117,432.621 766.775,446.619 773.541,461.07 779.387,475.917 784.29,491.101 788.231,506.563 791.194,522.241 793.168,538.075 794.145,554.001 794.122,569.957 793.097,585.881 791.076,601.708" fill="none" stroke="#474E5E" stroke-width="0.54"/>
+    <circle cx="778.844" cy="648.785" r="6.048" fill="#D8CEBD"/>
+    <circle cx="738.06" cy="721.037" r="8.165" fill="#E4572E"/>
+    <circle cx="676.186" cy="776.311" r="8.165" fill="#E4572E"/>
+    <circle cx="599.811" cy="808.724" r="6.048" fill="#D8CEBD"/>
+    <circle cx="517.068" cy="814.823" r="6.048" fill="#D8CEBD"/>
+    <circle cx="436.766" cy="793.958" r="6.048" fill="#D8CEBD"/>
+    <circle cx="367.457" cy="748.353" r="6.048" fill="#D8CEBD"/>
+    <circle cx="316.52" cy="682.861" r="6.048" fill="#D8CEBD"/>
+    <circle cx="289.379" cy="604.458" r="6.048" fill="#D8CEBD"/>
+    <circle cx="288.924" cy="521.492" r="8.165" fill="#E4572E"/>
+    <polyline points="858.459,445.354 865.155,465.665 870.557,486.358 874.643,507.35 877.398,528.559 878.81,549.898 878.874,571.285 877.589,592.633 874.96,613.857 870.999,634.873 865.72,655.598 859.145,675.949 851.3,695.844 842.216,715.206 831.929,733.956 820.481,752.02 807.916,769.326 794.285,785.806 779.642,801.393 764.045,816.027 747.557,829.647 730.243,842.201 712.171,853.638 693.415,863.913 674.048,872.985 654.147,880.817 633.792,887.379 613.064,892.645 592.045,896.593 570.819,899.208 549.47,900.48 528.084,900.403 506.745,898.977 485.539,896.209 464.549,892.109 443.859,886.694 423.552,879.985 403.709,872.009 384.408,862.798 365.726,852.388 347.737,840.821 330.514,828.142 314.124,814.403" fill="none" stroke="#73757B" stroke-width="1.404"/>
+    <polyline points="221.541,677.846 214.845,657.535 209.443,636.842 205.357,615.85 202.602,594.641 201.19,573.302 201.126,551.915 202.411,530.567 205.04,509.343 209.001,488.327 214.28,467.602 220.855,447.251 228.7,427.356 237.784,407.994 248.071,389.244 259.519,371.18 272.084,353.874 285.715,337.394 300.358,321.807 315.955,307.173 332.443,293.553 349.757,280.999 367.829,269.562 386.585,259.287 405.952,250.215 425.853,242.383 446.208,235.821 466.936,230.555 487.955,226.607 509.181,223.992 530.53,222.72 551.916,222.797 573.255,224.223 594.461,226.991 615.451,231.091 636.141,236.506 656.448,243.215 676.291,251.191 695.592,260.402 714.274,270.812 732.263,282.379 749.486,295.058 765.876,308.797" fill="none" stroke="#474E5E" stroke-width="0.54"/>
+    <circle cx="858.459" cy="445.354" r="7.344" fill="#D8CEBD"/>
+    <circle cx="876.188" cy="517.933" r="7.344" fill="#D8CEBD"/>
+    <circle cx="877.589" cy="592.633" r="7.344" fill="#D8CEBD"/>
+    <circle cx="862.593" cy="665.825" r="7.344" fill="#D8CEBD"/>
+    <circle cx="831.929" cy="733.956" r="7.344" fill="#D8CEBD"/>
+    <circle cx="787.086" cy="793.715" r="9.914" fill="#E4572E"/>
+    <circle cx="730.243" cy="842.201" r="7.344" fill="#D8CEBD"/>
+    <circle cx="664.159" cy="877.058" r="7.344" fill="#D8CEBD"/>
+    <circle cx="592.045" cy="896.593" r="9.914" fill="#E4572E"/>
+    <circle cx="517.403" cy="899.858" r="7.344" fill="#D8CEBD"/>
+    <circle cx="443.859" cy="886.694" r="7.344" fill="#D8CEBD"/>
+    <circle cx="374.984" cy="857.74" r="7.344" fill="#D8CEBD"/>
+    <circle cx="314.124" cy="814.403" r="7.344" fill="#D8CEBD"/>
+    <polyline points="828.331,355.758 832.988,362.444 837.491,369.234 841.836,376.127 846.022,383.118 850.046,390.203 853.906,397.378 857.599,404.641 861.125,411.987 864.481,419.412 867.665,426.912 870.676,434.483 873.512,442.121 876.172,449.823 878.653,457.584 880.956,465.4 883.078,473.266 885.019,481.18 886.777,489.136 888.352,497.13 889.743,505.159 890.948,513.217 891.968,521.301 892.802,529.406 893.449,537.528 893.909,545.663 894.182,553.807 894.267,561.954 894.166,570.102 893.876,578.244 893.4,586.378 892.737,594.499 891.887,602.603 890.851,610.685 889.629,618.741 888.222,626.766 886.632,634.757 884.857,642.71 882.901,650.62 880.763,658.482 878.445,666.293" fill="none" stroke="#E4572E" stroke-width="3.672"/>
+    <polygon points="540,499.222 602.378,561.6 540,623.978 477.622,561.6" fill="#D4CABB"/>
+    <polygon points="540,490.645 610.955,561.6 540,632.555 469.045,561.6" fill="none" stroke="#ACA7A0" stroke-width="1.296"/>
+    <polygon points="540,482.068 619.532,561.6 540,641.132 460.468,561.6" fill="#E4572E"/>
+    <polygon points="540,471.931 629.669,561.6 540,651.269 450.331,561.6" fill="none" stroke="#ACA7A0" stroke-width="1.296"/>
+    <line x1="121.824" y1="154.44" x2="121.824" y2="1036.8" fill="none" stroke="#434A5C" stroke-width="0.756"/>
+    <line x1="121.824" y1="154.44" x2="131.544" y2="154.44" fill="none" stroke="#4F5564" stroke-width="0.54"/>
+    <line x1="121.824" y1="222.314" x2="131.544" y2="222.314" fill="none" stroke="#4F5564" stroke-width="0.54"/>
+    <line x1="121.824" y1="290.188" x2="131.544" y2="290.188" fill="none" stroke="#4F5564" stroke-width="0.54"/>
+    <line x1="121.824" y1="358.062" x2="131.544" y2="358.062" fill="none" stroke="#4F5564" stroke-width="0.54"/>
+    <line x1="121.824" y1="425.935" x2="131.544" y2="425.935" fill="none" stroke="#4F5564" stroke-width="0.54"/>
+    <line x1="121.824" y1="493.809" x2="131.544" y2="493.809" fill="none" stroke="#4F5564" stroke-width="0.54"/>
+    <line x1="121.824" y1="561.683" x2="131.544" y2="561.683" fill="none" stroke="#4F5564" stroke-width="0.54"/>
+    <line x1="121.824" y1="629.557" x2="131.544" y2="629.557" fill="none" stroke="#4F5564" stroke-width="0.54"/>
+    <line x1="121.824" y1="697.431" x2="131.544" y2="697.431" fill="none" stroke="#4F5564" stroke-width="0.54"/>
+    <line x1="121.824" y1="765.305" x2="131.544" y2="765.305" fill="none" stroke="#4F5564" stroke-width="0.54"/>
+    <line x1="121.824" y1="833.178" x2="131.544" y2="833.178" fill="none" stroke="#4F5564" stroke-width="0.54"/>
+    <line x1="121.824" y1="901.052" x2="131.544" y2="901.052" fill="none" stroke="#4F5564" stroke-width="0.54"/>
+    <line x1="121.824" y1="968.926" x2="131.544" y2="968.926" fill="none" stroke="#4F5564" stroke-width="0.54"/>
+    <line x1="121.824" y1="1036.8" x2="131.544" y2="1036.8" fill="none" stroke="#4F5564" stroke-width="0.54"/>
+  </g>
+  <g id="layer-rules" inkscape:groupmode="layer" inkscape:label="Rules and ticks" data-label="Rules and ticks">
+    <line x1="75.6" y1="1112.4" x2="1004.4" y2="1112.4" fill="none" stroke="#474E5E" stroke-width="0.864"/>
+  </g>
+  <g id="layer-logo" inkscape:groupmode="layer" inkscape:label="Logo mark and wordmark (replaceable)" data-label="Logo mark and wordmark (replaceable)">
+    <line x1="98.28" y1="73.742" x2="98.28" y2="65.578" fill="none" stroke="#E8DCC8" stroke-width="3.402"/>
+    <circle cx="98.28" cy="65.578" r="9.072" fill="#E8DCC8"/>
+    <line x1="105.538" y1="81" x2="113.702" y2="81" fill="none" stroke="#E8DCC8" stroke-width="3.402"/>
+    <circle cx="113.702" cy="81" r="9.072" fill="#E8DCC8"/>
+    <line x1="98.28" y1="88.258" x2="98.28" y2="96.422" fill="none" stroke="#E8DCC8" stroke-width="3.402"/>
+    <circle cx="98.28" cy="96.422" r="9.072" fill="#E8DCC8"/>
+    <line x1="91.022" y1="81" x2="82.858" y2="81" fill="none" stroke="#E8DCC8" stroke-width="3.402"/>
+    <circle cx="82.858" cy="81" r="9.072" fill="#E8DCC8"/>
+    <circle cx="98.28" cy="81" r="7.031" fill="#E4572E"/>
+    <text x="134.568" y="94.608" font-family="Noto Sans SC" font-size="27.216" font-weight="700" fill="#E8DCC8" text-anchor="start" letter-spacing="0.816">会员空间平台</text>
+  </g>
+  <g id="layer-eyebrow" inkscape:groupmode="layer" inkscape:label="Eyebrow label" data-label="Eyebrow label">
+    <text x="1004.4" y="91.8" font-family="Noto Sans SC" font-size="19.98" font-weight="400" fill="#989593" text-anchor="end" letter-spacing="3.596">产业资源连接平台</text>
+  </g>
+  <g id="layer-title" inkscape:groupmode="layer" inkscape:label="Title (replaceable)" data-label="Title (replaceable)">
+    <text x="75.6" y="1282.759" font-family="Noto Sans SC" font-size="114.48" font-weight="700" fill="#E8DCC8" text-anchor="start" letter-spacing="2.29">会员空间平台</text>
+    <text x="75.6" y="1421.28" font-family="Noto Sans SC" font-size="114.48" font-weight="700" fill="#E4572E" text-anchor="start" letter-spacing="2.29">正式上线</text>
+  </g>
+  <g id="layer-subtitle" inkscape:groupmode="layer" inkscape:label="Subtitle (replaceable)" data-label="Subtitle (replaceable)">
+    <text x="75.6" y="1514.16" font-family="Noto Sans SC" font-size="32.4" font-weight="400" fill="#C8C0B3" text-anchor="start" letter-spacing="0.324">连接产业资源，对接商机，服务每一家会员</text>
+  </g>
+  <g id="layer-cta" inkscape:groupmode="layer" inkscape:label="Call to action (replaceable)" data-label="Call to action (replaceable)">
+    <text x="75.6" y="1695.6" font-family="Noto Sans SC" font-size="25.92" font-weight="400" fill="#B0AAA3" text-anchor="start" letter-spacing="1.555">扫码进入会员端</text>
+  </g>
+  <g id="layer-date" inkscape:groupmode="layer" inkscape:label="Launch date (replaceable)" data-label="Launch date (replaceable)">
+    <text x="75.6" y="1614.6" font-family="Noto Sans SC" font-size="29.16" font-weight="700" fill="#E8DCC8" text-anchor="start" letter-spacing="1.75">YYYY.MM.DD</text>
+  </g>
+  <g id="layer-qr" inkscape:groupmode="layer" inkscape:label="QR entry (replaceable)" data-label="QR entry (replaceable)">
+    <rect x="837" y="1598.4" width="162" height="162" fill="#E8DCC8"/>
+    <rect x="844.29" y="1605.69" width="147.42" height="147.42" fill="none" stroke="#1F2A44" stroke-width="1.782"/>
+    <image x="854.01" y="1615.41" width="127.98" height="127.98" preserveAspectRatio="none" xlink:href="data:image/png;base64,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"/>
+    <line x1="828.9" y1="1590.3" x2="861.3" y2="1590.3" fill="none" stroke="#E4572E" stroke-width="3.564"/>
+    <line x1="828.9" y1="1590.3" x2="828.9" y2="1622.7" fill="none" stroke="#E4572E" stroke-width="3.564"/>
+    <line x1="1007.1" y1="1590.3" x2="974.7" y2="1590.3" fill="none" stroke="#E4572E" stroke-width="3.564"/>
+    <line x1="1007.1" y1="1590.3" x2="1007.1" y2="1622.7" fill="none" stroke="#E4572E" stroke-width="3.564"/>
+    <line x1="828.9" y1="1768.5" x2="861.3" y2="1768.5" fill="none" stroke="#E4572E" stroke-width="3.564"/>
+    <line x1="828.9" y1="1768.5" x2="828.9" y2="1736.1" fill="none" stroke="#E4572E" stroke-width="3.564"/>
+    <line x1="1007.1" y1="1768.5" x2="974.7" y2="1768.5" fill="none" stroke="#E4572E" stroke-width="3.564"/>
+    <line x1="1007.1" y1="1768.5" x2="1007.1" y2="1736.1" fill="none" stroke="#E4572E" stroke-width="3.564"/>
+  </g>
+  <g id="layer-footer" inkscape:groupmode="layer" inkscape:label="Footer" data-label="Footer">
+    <text x="75.6" y="1863" font-family="Noto Sans SC" font-size="14.58" font-weight="400" fill="#73757B" text-anchor="start" letter-spacing="1.458">会员空间平台 · 产业资源连接平台</text>
+  </g>
+  <g id="layer-print-marks" inkscape:groupmode="layer" inkscape:label="Printer marks (A2 only)" data-label="Printer marks (A2 only)">
+  </g>
+</svg>

@@ -15,7 +15,7 @@ from PIL import Image
 from pypdf import PdfReader
 
 ROOT = Path(__file__).resolve().parents[1]
-DIST = ROOT / "dist"
+DIST = ROOT / "deliverables"
 RE_RG = re.compile(rb"(?<![A-Za-z])rg(?![A-Za-z])")
 RE_RG_UP = re.compile(rb"(?<![A-Za-z])RG(?![A-Za-z])")
 RE_K = re.compile(rb"(?<![A-Za-z])k(?![A-Za-z])")
@@ -62,7 +62,7 @@ def main() -> int:
         total += 1
         digest = hashlib.sha256(path.read_bytes()).hexdigest()[:16]
         print("%-44s %9s B  sha256:%s" % (path.relative_to(ROOT).as_posix(), format(path.stat().st_size, ","), digest))
-    print("files in dist/: %d" % total)
+    print("files in deliverables/: %d" % total)
 
     print()
     print("== raster sizes ==")

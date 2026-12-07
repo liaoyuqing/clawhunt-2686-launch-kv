@@ -81,7 +81,7 @@ def measure(scene, fonts: dict) -> dict:
 
 def main(argv=None) -> int:
     ap = argparse.ArgumentParser()
-    ap.add_argument("--out", default=str(ROOT / "dist"))
+    ap.add_argument("--out", default=str(ROOT / "deliverables"))
     ap.add_argument("--only", nargs="*", default=None)
     args = ap.parse_args(argv)
     out = pathlib.Path(args.out)

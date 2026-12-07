@@ -55,7 +55,7 @@
 
 ### 3. 槽位像素实测
 
-构建时把每个图层单独光栅化，与底板颜色做差得到墨迹包围盒，再判断是否落在槽位内。竖版与 A2 的实测（单位 px，完整 56 行见 `dist/checks/measurements.json`）：
+构建时把每个图层单独光栅化，与底板颜色做差得到墨迹包围盒，再判断是否落在槽位内。竖版与 A2 的实测（单位 px，完整 56 行见 `deliverables/checks/measurements.json`）：
 
 | 规格 | 版本 | 槽位 | 墨迹尺寸 | 是否在槽位内 |
 | --- | --- | --- | --- | --- |
@@ -75,17 +75,17 @@
 
 | 文件 | 内容 |
 | --- | --- |
-| `dist/previews/swap-compare-vertical.png` | 1080 × 1920 两联，左基础右替换 |
-| `dist/previews/swap-compare-landscape.png` | 1920 × 1080 两联 |
-| `dist/previews/swap-compare-square.png` | 1080 × 1080 两联 |
-| `dist/previews/swap-compare-a2.png` | A2 缩略两联 |
+| `deliverables/previews/swap-compare-vertical.png` | 1080 × 1920 两联，左基础右替换 |
+| `deliverables/previews/swap-compare-landscape.png` | 1920 × 1080 两联 |
+| `deliverables/previews/swap-compare-square.png` | 1080 × 1080 两联 |
+| `deliverables/previews/swap-compare-a2.png` | A2 缩略两联 |
 
 每张对比图上缘标注 `BASE` / `SWAP`，下方一行小字说明“同名槽位、同基线，标题自动适配”。两联使用同一缩放比例，可以直接叠看边框与分隔线的位置。
 
 ## 复现
 
 ```bash
-python -m src.build --out dist
+python -m src.build --out deliverables
 python -m pytest tests -q -k swap
 ```
 

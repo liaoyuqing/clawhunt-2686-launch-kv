@@ -1,0 +1,28 @@
+{
+  "$comment": "All artwork copy lives here. base = artwork as delivered; swap = alternative copy used to prove the replaceable layers keep the layout.",
+  "base": {
+    "title_1": "会员空间平台",
+    "title_2": "正式上线",
+    "subtitle": "连接产业资源，对接商机，服务每一家会员",
+    "date": "YYYY.MM.DD",
+    "cta": "扫码进入会员端",
+    "logo_text": "会员空间平台",
+    "eyebrow": "产业资源连接平台",
+    "footer": "会员空间平台 · 产业资源连接平台"
+  },
+  "swap": {
+    "title_1": "会员空间平台",
+    "title_2": "产业资源连接计划启动",
+    "subtitle": "连接产业资源，对接商机，服务每一家会员",
+    "date": "2026.03.18",
+    "cta": "扫码进入会员端",
+    "logo_text": "会员空间",
+    "eyebrow": "产业资源连接平台",
+    "footer": "会员空间平台 · 产业资源连接平台"
+  },
+  "qr": {
+    "payload": "MEMBER-SPACE-PLATFORM/LAUNCH/2026.03.18/ENTRY",
+    "payload_swap": "MEMBER-SPACE-PLATFORM/PARTNER/2026.03.18/ENTRY",
+    "note": "Fictional payloads used only to demonstrate the replaceable QR layer."
+  }
+}

@@ -16,6 +16,7 @@ from reportlab.pdfbase import pdfmetrics
 from reportlab.pdfgen import canvas as rl_canvas
 
 from .render_pdf import FONT_NAMES, register_fonts
+from . import pdfmeta
 
 DIRECTIONS = (
     ("A 节点场（选定）",
@@ -86,7 +87,7 @@ def build(path, fonts: dict, brand) -> pathlib.Path:
     sand = CMYKColor(*brand.secondary.cmyk)
     muted = CMYKColor(0.72, 0.63, 0.42, 0.30)
 
-    c = rl_canvas.Canvas(str(p), pagesize=A4, pageCompression=1)
+    c = rl_canvas.Canvas(str(p), pagesize=A4, pageCompression=1, invariant=True)
     c.setTitle("会员空间平台 · 上线主视觉设计说明")
     c.setAuthor("ClawForge")
     c.setSubject("S4-BRAND-009 one-page design note: three directions, selected direction, colour / type / size")
@@ -161,4 +162,9 @@ def build(path, fonts: dict, brand) -> pathlib.Path:
 
     c.showPage()
     c.save()
+    pdfmeta.stamp(
+        p,
+        title="会员空间平台 · 上线主视觉设计说明",
+        subject="S4-BRAND-009 one-page design note: three directions, selected direction, colour / type / size",
+    )
     return p

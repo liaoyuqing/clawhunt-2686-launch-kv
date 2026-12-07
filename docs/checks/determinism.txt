@@ -1,0 +1,24 @@
+$ python -m src.build --out build/detA
+$ python -m src.build --out build/detB
+
+sha256 of the two clean builds
+
+pdf/launch-a2-print-cmyk.pdf           5611e9a5f4351ee2  5611e9a5f4351ee2  identical
+pdf/launch-a2-print-cmyk-swap.pdf      9d3b06332a88362f  9d3b06332a88362f  identical
+pdf/design-notes.pdf                   f114c7d7dce7f791  f114c7d7dce7f791  identical
+png/launch-vertical.png                66119320331fd109  66119320331fd109  identical
+png/launch-landscape.png               ce1cf01f660ecbb7  ce1cf01f660ecbb7  identical
+png/launch-square.png                  966266ad24d6b029  966266ad24d6b029  identical
+png/launch-a2.png                      4220dcadc7527e73  4220dcadc7527e73  identical
+
+result: all identical
+
+shipped deliverables match this build:
+
+pdf/launch-a2-print-cmyk.pdf           5611e9a5f4351ee2  same
+pdf/launch-a2-print-cmyk-swap.pdf      9d3b06332a88362f  same
+pdf/design-notes.pdf                   f114c7d7dce7f791  same
+png/launch-vertical.png                66119320331fd109  same
+png/launch-landscape.png               ce1cf01f660ecbb7  same
+png/launch-square.png                  966266ad24d6b029  same
+png/launch-a2.png                      4220dcadc7527e73  same

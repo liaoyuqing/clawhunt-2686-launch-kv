@@ -56,12 +56,27 @@ landscape: slots_base=7 slots_swap=7 outside=none hash_equal=True title_ratio=0.
 square: slots_base=7 slots_swap=7 outside=none hash_equal=True title_ratio=0.8216
 a2: slots_base=7 slots_swap=7 outside=none hash_equal=True title_ratio=0.7972
 
-design-notes.pdf  1 page A4  75.5 kB  bytes=77350
+design-notes.pdf  1 page A4  81.2 kB  bytes=83150
 font NotoSansSC-Regular.ttf   sha256=9843469d…8a32  10.60 MB  source=repo
 font NotoSansSC-Bold.ttf      sha256=de8b54e5…4b3c  10.59 MB  source=repo
 ```
 
 `outside=none` 表示 7 个槽位在基础版与替换版里都没有越界；`hash_equal=True` 表示非替换图层的几何哈希一致。
+
+## 构建确定性
+
+同一棵树连续构建两次，`deliverables/` 下 31 个文件逐字节相同；证据是 `docs/checks/determinism.txt`（两次独立构建的 sha256 对照）与 `tests/test_reproducible_build.py`（连续构建两次，断言 7 个主产物 sha256 相同，并校验 Info 字典与字体资源）。
+
+- 固定元数据：所有 PDF 写出后由 `src/pdfmeta.py` 统一重写 Info 字典，`/CreationDate` 与 `/ModDate` 同为 `D:20260101000000+08'00'`（`SOURCE_DATE_EPOCH` 未设置时的默认值），`/Producer` 固定为 `ClawForge build.py (ReportLab)`，`/Creator` 为 `ClawForge build.py`，`/Title`、`/Author`、`/Subject` 逐规格写死。
+- 时间戳来源：优先读环境变量 `SOURCE_DATE_EPOCH`，按 UTC+8 换成年月日时分秒；未设置时用上面的默认常量。设置后同一 epoch 在任意机器得到同一日期串：
+
+  ```powershell
+  $env:SOURCE_DATE_EPOCH = '0'; python -m src.build --out build/repro
+  ```
+
+  得到 `D:19700101080000+08'00'`。
+- 字体子集顺序：`src/render_pdf.py` 用 `WEIGHT_ORDER = ("regular", "bold")` 显式注册，不遍历 dict；页面先以 Regular 起笔，因此子集标签顺序固定为 Regular → Bold，两次构建的字体资源表完全一致。`pdfmeta.stamp()` 还会移除 reportlab 的空 Helvetica 前导，PDF 里不再出现未嵌入的 base-14 字体名。
+- 位图：Pillow 写 PNG 不带时间块；四张主 PNG 由固定场景生成，A2 的二维码按模块画成矢量，不经过图像重采样。
 
 ## 测试
 
@@ -72,11 +87,11 @@ python -m pytest tests -q
 输出（`docs/checks/pytest.txt` 原文）：
 
 ```text
-.............................                                            [100%]
-29 passed in 3.36s
+..............................                                           [100%]
+30 passed in 138.29s (0:02:18)
 ```
 
-同一套用例在冷缓存首次运行为 `29 passed in 4.47s`，差异只是字体解码与图片缓存。
+30 条里第 30 条是两次完整构建的逐字节比较，因此总时长主要由两次构建构成（单次构建约 65 s）；其余 29 条在 5 s 量级。
 
 ## 交付物核对
 
@@ -98,7 +113,7 @@ launch-vertical.png      1080x1920 px  RGB
 
 == design-notes.pdf ==
 pages               1
-size on disk        77,350 B
+size on disk        83,150 B
 page size           210.0 x 297.0 mm (A4 = 210.0 x 297.0)
 direction paragraphs 99 / 86 / 92 chars
 
@@ -156,6 +171,7 @@ all checks passed
 | 27 | A2 PDF 里出现 `0 0 0 1 k`，二维码模块为纯 K | 印刷安全 |
 | 28 | `design-notes.pdf` 单页 A4，三方向说明各 60–100 字，正文可抽取 | 单页设计说明 |
 | 29 | `deliverables/` 的 31 个文件与清单完全一致，无多无少 | 交付清单 |
+| 30 | 连续构建两次，7 个主产物 sha256 全部相同，PDF Info 日期固定、字体顺序固定 | 可复现 |
 
 ## 已知取舍
 

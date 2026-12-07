@@ -12,6 +12,6 @@ landscape: slots_base=7 slots_swap=7 outside=none hash_equal=True title_ratio=0.
 square: slots_base=7 slots_swap=7 outside=none hash_equal=True title_ratio=0.8216
 a2: slots_base=7 slots_swap=7 outside=none hash_equal=True title_ratio=0.7972
 
-design-notes.pdf  1 page A4  75.5 kB  bytes=77350
+design-notes.pdf  1 page A4  81.2 kB  bytes=83150
 font NotoSansSC-Regular.ttf   sha256=9843469db469e85c90b689d374e39034dcb0863821e8ac5e59566b5e3fff8a32  10.60 MB  source=repo
 font NotoSansSC-Bold.ttf      sha256=de8b54e578a49d2bd2a887689d5923a98bfcef3367548a02de58214d55124b3c  10.59 MB  source=repo

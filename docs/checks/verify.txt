@@ -1,9 +1,9 @@
 == deliverables ==
-deliverables/checks/build-report.txt             1,204 B  sha256:42a5213a4f1ef4b4
+deliverables/checks/build-report.txt             1,204 B  sha256:11657bbf2c5a2cc5
 deliverables/checks/measurements.json           17,775 B  sha256:7c11ea75e61c62ef
-deliverables/pdf/design-notes.pdf               77,350 B  sha256:adf9c1cc2b22e2fe
-deliverables/pdf/launch-a2-print-cmyk-swap.pdf   163,864 B  sha256:8ef364e72c14fd9e
-deliverables/pdf/launch-a2-print-cmyk.pdf      161,041 B  sha256:23867eb9ba2891a6
+deliverables/pdf/design-notes.pdf               83,150 B  sha256:f114c7d7dce7f791
+deliverables/pdf/launch-a2-print-cmyk-swap.pdf   164,030 B  sha256:9d3b06332a88362f
+deliverables/pdf/launch-a2-print-cmyk.pdf      161,207 B  sha256:5611e9a5f4351ee2
 deliverables/png/launch-a2-swap.png            831,766 B  sha256:965a2dd392849852
 deliverables/png/launch-a2.png                 774,274 B  sha256:4220dcadc7527e73
 deliverables/png/launch-landscape-swap.png     250,040 B  sha256:b1c09e284af58d58
@@ -48,13 +48,13 @@ sketch-c.png             1080x1920 px  RGB
 
 == design-notes.pdf ==
 pages               1
-size on disk        77,350 B
+size on disk        83,150 B
 page size           210.0 x 297.0 mm (A4 = 210.0 x 297.0)
 direction paragraphs 99 / 86 / 92 chars
 
 == launch-a2-print-cmyk-swap.pdf ==
 pages               1
-size on disk        163,864 B
+size on disk        164,030 B
 MediaBox            1207.56 x 1700.79 pt = 426.0 x 600.0 mm
 TrimBox             1190.55 x 1683.78 pt = 420.0 x 594.0 mm
 TrimBox inset       left 3.0 mm  bottom 3.0 mm
@@ -68,7 +68,7 @@ font /F3+0    /AAAAAA+NotoSansSC-Regular         embedded=True
 
 == launch-a2-print-cmyk.pdf ==
 pages               1
-size on disk        161,041 B
+size on disk        161,207 B
 MediaBox            1207.56 x 1700.79 pt = 426.0 x 600.0 mm
 TrimBox             1190.55 x 1683.78 pt = 420.0 x 594.0 mm
 TrimBox inset       left 3.0 mm  bottom 3.0 mm

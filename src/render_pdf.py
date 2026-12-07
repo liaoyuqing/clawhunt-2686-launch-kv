@@ -10,13 +10,18 @@ from reportlab.pdfbase.ttfonts import TTFont
 from reportlab.pdfgen import canvas as rl_canvas
 
 from .prims import Circle, Img, Line, Poly, Rect, Scene, Text
+from . import pdfmeta
 
 FONT_NAMES = {"regular": "ClawForgeSans", "bold": "ClawForgeSans-Bold"}
+WEIGHT_ORDER = ("regular", "bold")  # fixed order: font subset tags must not depend on dict order
 ANCHOR = {"left": 0.0, "center": 0.5, "right": 1.0}
 
 
 def register_fonts(fonts: dict) -> None:
-    for weight, name in FONT_NAMES.items():
+    for weight in WEIGHT_ORDER:
+        name = FONT_NAMES[weight]
+        if weight not in fonts:
+            continue
         if name not in pdfmetrics.getRegisteredFontNames():
             pdfmetrics.registerFont(TTFont(name, str(fonts[weight])))
 
@@ -183,9 +188,10 @@ def _boxes(path, page, trim_mm, bleed_mm) -> None:
         page_obj.trimbox = RectangleObject((tx, ty, tx + trim_w, ty + trim_h))
         writer.add_page(page_obj)
     writer.add_metadata({
-        "/Title": f"ClawForge launch KV print master {trim_mm[0]:g}x{trim_mm[1]:g} mm CMYK",
-        "/Author": "ClawForge",
-        "/Subject": f"420x594 mm trim, {bleed_mm:g} mm bleed, {inset:.2f} pt bleed inset",
+        **pdfmeta.metadata(
+            title=f"ClawForge launch KV print master {trim_mm[0]:g}x{trim_mm[1]:g} mm CMYK",
+            subject=f"420x594 mm trim, {bleed_mm:g} mm bleed, {inset:.2f} pt bleed inset",
+        ),
     })
     with open(path, "wb") as fh:
         writer.write(fh)

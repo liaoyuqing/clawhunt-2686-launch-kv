@@ -11,6 +11,7 @@ AC=2 | item=a2-pdf-media-box | expected=MediaBox 426x600 mm | measured=1207.56x1
 AC=2 | item=a2-pdf-trim-box | expected=TrimBox 420x594 mm，四边内缩 3 mm | measured=1190.55x1683.78 pt = 420.0x594.0 mm, inset 3.0 mm | evidence=deliverables/pdf/launch-a2-print-cmyk.pdf
 AC=2 | item=pdf-cmyk-only | expected=不含 RGB 运算符 | measured=rg=0, RG=0, k=378, K=213 | evidence=docs/checks/verify.txt
 AC=2 | item=pdf-no-raster | expected=印前文件不嵌位图 | measured=images=0 (pypdf) / 0 (fitz)，二维码为 100% K 矢量方块 | evidence=docs/checks/verify.txt
+AC=2 | item=build-deterministic | expected=同一棵树两次构建逐字节一致 | measured=7 个主产物 sha256 全同；Info 日期 D:20260101000000+08'00'；字体 Regular→Bold | evidence=docs/checks/determinism.txt
 AC=2 | item=pdf-fonts-embedded | expected=全部字体子集嵌入 | measured=NotoSansSC-Bold=True, NotoSansSC-Regular=True | evidence=docs/checks/verify.txt
 AC=2 | item=ink-limit | expected=总墨量 <= 300% | measured=最高 253% (主色 90/78/40/45) | evidence=docs/DESIGN-NOTES.md
 AC=3 | item=layer-count | expected=每个规格 12 个命名图层 | measured=12/12/12/12 (base 与 swap 各 12) | evidence=deliverables/svg/

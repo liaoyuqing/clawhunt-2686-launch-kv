@@ -49,12 +49,12 @@ landscape: slots_base=7 slots_swap=7 outside=none hash_equal=True title_ratio=0.
 square: slots_base=7 slots_swap=7 outside=none hash_equal=True title_ratio=0.8216
 a2: slots_base=7 slots_swap=7 outside=none hash_equal=True title_ratio=0.7972
 
-design-notes.pdf  1 page A4  75.5 kB  bytes=77350
+design-notes.pdf  1 page A4  81.2 kB  bytes=83150
 font NotoSansSC-Regular.ttf   sha256=9843469d…8a32  10.60 MB  source=repo
 font NotoSansSC-Bold.ttf      sha256=de8b54e5…4b3c  10.59 MB  source=repo
 ```
 
-构建是确定性的：同一份 `config/` 重复执行，SVG 逐字节一致（不写入时间戳），PNG 与 PDF 的几何与配色一致。
+构建是逐字节确定性的：同一份 `config/` 连续两次构建，`deliverables/` 的 31 个文件 sha256 全同。PDF 的 Info 字典写死为 `D:20260101000000+08'00'`（可用 `SOURCE_DATE_EPOCH` 覆盖），字体按 Regular → Bold 固定顺序子集化。证据见 [docs/checks/determinism.txt](docs/checks/determinism.txt)。
 
 ## 测试
 
@@ -62,7 +62,7 @@ font NotoSansSC-Bold.ttf      sha256=de8b54e5…4b3c  10.59 MB  source=repo
 python -m pytest tests -q
 ```
 
-实测：`29 passed in 3.36s`（冷缓存首次运行为 3.85 s，差异只在字体实例化与图片解码；完整输出见 [docs/checks/pytest.txt](docs/checks/pytest.txt) 与 [docs/CHECKS.md](docs/CHECKS.md)）。测试覆盖四个规格的像素尺寸、A2 的 300 dpi 与 3 mm 出血换算、PDF 的 MediaBox/TrimBox、纯 CMYK 与字体嵌入、A2 PDF 无任何位图（二维码为 100% K 矢量方块）、单页 A4 设计说明、12 个图层是否齐全、替换后非替换图层几何哈希是否不变、标题自动适配、槽位实测是否越界、文案硬性规则、二维码有效性、配色是否只由三种品牌墨混合而成、总墨量是否 ≤ 300%、是否出现外来品牌名、是否夹带照片资源。
+实测：`30 passed in 138.29s`（第 30 条连续构建两次并逐字节比较，占掉两次构建的时间；其余 29 条在 5 s 量级。完整输出见 [docs/checks/pytest.txt](docs/checks/pytest.txt) 与 [docs/CHECKS.md](docs/CHECKS.md)）。测试覆盖四个规格的像素尺寸、A2 的 300 dpi 与 3 mm 出血换算、PDF 的 MediaBox/TrimBox、纯 CMYK 与字体嵌入、A2 PDF 无任何位图（二维码为 100% K 矢量方块）、单页 A4 设计说明、12 个图层是否齐全、替换后非替换图层几何哈希是否不变、标题自动适配、槽位实测是否越界、文案硬性规则、二维码有效性、配色是否只由三种品牌墨混合而成、总墨量是否 ≤ 300%、是否出现外来品牌名、是否夹带照片资源。
 
 ## 目录结构
 
@@ -75,10 +75,11 @@ src/layout.py      四种规格 + 三个草图的版式，命名图层，可替�
 src/render_svg.py  矢量源输出，一个图层一个 <g id="layer-*">
 src/render_png.py  Pillow 光栅化，屏幕版 2 倍超采样后 LANCZOS 缩回
 src/render_pdf.py  reportlab 纯 CMYK 输出，pypdf 补 TrimBox，清洗未用字体
+src/pdfmeta.py     固定 PDF 元数据与日期，保证两次构建逐字节相同
 src/qr.py          二维码生成（PNG 供屏幕，模块矩阵供印前矢量绘制）
 src/design_notes.py 单页 A4 设计说明 PDF
 src/build.py       一次构建全部产物与实测报告
-tests/             25 条验收用例
+tests/             30 条验收用例（含两次构建逐字节比较）
 docs/              设计说明、印前规格、替换证明、实测日志
 fonts/             Noto Sans SC Regular/Bold 静态实例 + OFL.txt
 deliverables/      31 个已构建产物（随仓库提交，便于直接取用）

@@ -23,6 +23,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 
 from src import layout  # noqa: E402
+from src import qr  # noqa: E402
 from src.brand import Ink, load_brand, load_copy, qr_payloads  # noqa: E402
 from src.field import _arc  # noqa: E402
 from src.fonts import ensure_weights  # noqa: E402
@@ -243,17 +244,16 @@ def test_qr_payloads_are_distinct():
     assert payloads["payload"].startswith("MEMBER-SPACE-PLATFORM/")
 
 
-def test_qr_asset_is_a_scannable_symbol():
-    import qrcode
-
+def test_qr_asset_is_a_scannable_symbol(tmp_path, brand):
     payloads = qr_payloads()
-    code = qrcode.QRCode(version=None, error_correction=qrcode.constants.ERROR_CORRECT_M,
-                         box_size=16, border=2)
-    code.add_data(payloads["payload"])
-    code.make(fit=True)
-    assert code.modules_count >= 21
-    with Image.open(ROOT / "build" / "qr-entry-base.png") as im:
+    rows = qr.module_rows(payloads["payload"], border=2)
+    assert len(rows) >= 21
+    assert all(len(row) == len(rows) for row in rows)
+    png = qr.make_qr(payloads["payload"], str(tmp_path / "qr.png"),
+                     brand.primary, brand.secondary, px=1024, border=2)
+    with Image.open(png) as im:
         assert im.size == (1024, 1024)
+        assert len(im.convert("RGB").getcolors(maxcolors=1 << 20) or []) <= 2
 
 
 def _segment_distance(rgb, a, b) -> float:
